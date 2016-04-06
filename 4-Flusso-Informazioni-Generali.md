@@ -4,11 +4,11 @@ Questo flusso include le chiamate che permettono di importare tutte le informazi
 
 Queste informazioni possono essere messe in relazione con le strutture restituite in fase di prenotazione, o importate a fini di mappatura o importazione anagrafiche, a seconda del funzionamento del sistema in cui si desidera integrare il prodotto fornito da Eden Viaggi.
 
-![Flusso Dati Statici](file:///C:/Users/antonio.gaglio/Documents/GitHub/eden-product-distribution.wiki/Images/static_data_it_1.jpg)
+![Flusso Dati Statici](https://github.com/EdenViaggi/eden-product-distribution/wiki/Images/static_data_it_1.jpg)
 
 Inoltre, sono considerate informazioni generali anche le sistemazioni e i trattamenti, reperibili secondo il seguente flusso logico:
 
-![Flusso Dati Statici](file:///C:/Users/antonio.gaglio/Documents/GitHub/eden-product-distribution.wiki/Images/static_data_it_2.jpg) 
+![Flusso Dati Statici](https://github.com/EdenViaggi/eden-product-distribution/wiki/Images/static_data_it_2.jpg) 
 
 ***
 
