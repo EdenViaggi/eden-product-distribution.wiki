@@ -6,13 +6,13 @@ Si noti che nei flussi sono riportate le chiamate getPlaces e getHotels: queste 
 
 Segue flusso logico delle chiamate da eseguire:
 
-![Solo Land 1](file:///C:/Users/antonio.gaglio/Documents/GitHub/eden-product-distribution.wiki/Images/booking_flow_land_it_1.jpg)
+![Solo Land 1](https://github.com/EdenViaggi/eden-product-distribution/wiki/Images/booking_flow_land_it_1.jpg)
 
 I codici delle sistemazioni e dei trattamenti, restituiti in risposta alle chiamate, possono essere messi in relazione con le descrizioni ricavate dalle chiamate getTreatments e getAccomodations.
 
 Utilizzando i servizi alternativi, in particolare la ricerca per struttura e i servizi di creazione e conferma preventivo, il flusso può essere alternativamente schematizzato come segue:
 
-![Solo Land 2](file:///C:/Users/antonio.gaglio/Documents/GitHub/eden-product-distribution.wiki/Images/booking_flow_land_it_2.jpg)
+![Solo Land 2](https://github.com/EdenViaggi/eden-product-distribution/wiki/Images/booking_flow_land_it_2.jpg)
 
 A differenza del flusso precedentemente descritto, questo flusso verifica la disponibilità di un elenco di strutture, a prescindere dalla località in cui si trovano, tramite la chiamata getFltCacheData. Questa funzionalità permette di svincolare il cliente integrato dalla mappatura delle destinazioni di Eden Viaggi, e di verificare la disponibilità di singoli prodotti mappati sul proprio sistema.
 
