@@ -22,7 +22,7 @@ Si consiglia di eseguire aggiornamenti periodici, con frequenza giornaliera o al
 Per ottimizzare i flussi di aggiornamento, si suggerisce di adottare una logica incrementale: eseguire una prima importazione, effettuando le chiamate in sequenza e mettendo in relazione i risultati in base agli ID ottenuti in risposta. Periodicamente si può rieseguire un’importazione completa.
 I successivi aggiornamenti periodici possono essere fatti come segue:
 
-1.	Eseguire una chiamata getHotels, e confrontare l’elenco delle strutture con quelle precedentemente importate. Aggiungere eventuali nuove strutture, rimuovere eventuali strutture non più presenti. NB: ciascuna struttura può comparire più volte in elenco, in base al fatto che sia associata a più località diverse. Non è da considerarsi un errore.
+1.	Eseguire una chiamata getHotels, e confrontare l’elenco delle strutture con quelle precedentemente importate. Aggiungere eventuali nuove strutture, rimuovere eventuali strutture non più presenti. NB: ciascuna struttura può comparire più volte in elenco, in base al fatto che sia associata a più programmi di vendita diversi. Non è da considerarsi un errore.
 2.	Eseguire una chiamata getInfos per ciascuna nuova struttura
 3.	Eseguire una chiamata getImages per ciascuna nuova struttura
 4.	Eseguire una chiamata getVideo per ciascuna nuova struttura
