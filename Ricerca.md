@@ -12,7 +12,7 @@ A partire dai dati restituiti in risposta, è comunque possibile calcolare l’e
 
 Il calcolo, da applicare a ciascuna sistemazione che compone il preventivo, è strutturato come segue:
 
-![Calcolo prezzo netto in ricerca](file:///C:/Users/antonio.gaglio/Documents/GitHub/eden-product-distribution.wiki/Images/search_netPrice_it_1.jpg)
+![Calcolo prezzo netto in ricerca](https://github.com/EdenViaggi/eden-product-distribution/wiki/Images/search_netPrice_it_1.jpg)
 
 Segue un esempio pratico, relativo a un’Agenzia che ha diritto all’8% di commissioni.
 
@@ -34,7 +34,7 @@ Data la seguente parte di risposta json:
 
 Il prezzo nettizzato di questa soluzione sarà:
 
-![Esempio di calcolo prezzo netto in ricerca](file:///C:/Users/antonio.gaglio/Documents/GitHub/eden-product-distribution.wiki/Images/search_netPrice_it_2.jpg)
+![Esempio di calcolo prezzo netto in ricerca](https://github.com/EdenViaggi/eden-product-distribution/wiki/Images/search_netPrice_it_2.jpg)
 
 Da questo totale può essere sottratto l’importo relativo all’assicurazione facoltativa Prenota Sicuro Plus, qualora il cliente intenda rinunciarvi.
 
