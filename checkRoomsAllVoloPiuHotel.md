@@ -132,10 +132,10 @@ Note:
 
 **Output:**
 
-**info**: contiene due elementi:
-	-**key_hotel**: codice necessario per concludere l'acquisto di un pacchetto mediante la chimata a "bookingRoomsAll",
-	-**fllights**: contiene le informazioni associate al/ai volo/i
-	-**rooms**: informazioni sulle stanze
+- **info**: contiene due elementi:
+	- **key_hotel**: codice necessario per concludere l'acquisto di un pacchetto mediante la chimata a "bookingRoomsAll",
+	- **fllights**: contiene le informazioni associate al/ai volo/i
+	- **rooms**: informazioni sulle stanze
 
 Descrizione campi contenuti in **rooms**:
 - **codice_hid**: sequenza di caratteri che identifica la stanza ed è obbligatorio per effettuare una prenotazione (vedere bookingRoomsAll)
