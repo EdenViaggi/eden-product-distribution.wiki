@@ -1,5 +1,10 @@
 #checkRooms: Solo Soggiorno
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 |**Descrizione:**||
 |----------------||
 ||usata per verificare la reale disponibilità delle stanze, mostrando le diverse tipologie e caratteristiche delle stesse.|
