@@ -57,7 +57,6 @@
 
 **REST**
 ```json
-Response JSON:
 	{ 
 		"info": {
 			"key_hotel": "MSS38120"
