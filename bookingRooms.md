@@ -15,8 +15,8 @@
 	"key_hotel": "MAI78706",
 	"rooms": [
 		{
-			"codice_hid": "DB"
-			"codice_trattamento": "AI"
+			"codice_hid": "DB",
+			"codice_trattamento": "AI",
 			"persons": [
 				{
 					"title": "Mr",
