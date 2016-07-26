@@ -5,7 +5,7 @@
 **Esempio Request:** Richiesta di una stanza per 2 adulti e una stanza per 2 adulti e 1 bambino di 5 anni. Il soggiorno inizia in data 11/12/2013 e termina in data 25/12/2013 presso la struttura Sharm Reef Resort di Scharm El Sheik (codice struttura 001MSS38120H)
 
 **REST** 
-
+```json
 {
 	"username": "00100",
 	"password": "XXXXXX",
@@ -22,7 +22,7 @@
 		}
 	]
 }
-
+```
 **SOAP** 
 
 	<checkRoomsSoloSoggiornoRQ>
@@ -43,7 +43,6 @@
 	</checkRoomsSoloSoggiornoRQ> 
 
 	
-
 **Input:**
 - **username**
 - **password**
@@ -54,26 +53,10 @@
 - **lang**
 
 
-Sintassi:
-	soap checkRooms(string usesrname, string password, string codice_struttura, date data_inizio, date data_fine, Avrooms rooms, [string lang])
-
-
-	client = new SoapClient("http://195.96.200.202/webservice/ws/service");
-    codice_localita = "655";
-    List<Avroom> rooms = new ArrayList<>();
-    Avroom avroom_1 = new Avroom();
-    avroom_1.setAdults(2);
-    rooms.add(avroom_1);
-    Avroom avroom_2 = new Avroom();
-    avroom_2.setAdults(2);
-    avroom_2.setChilds("5");
-    rooms.add(avroom_2);
-    res = client.checkRooms("00100", "XXXXXX", "001MSS72047H", "2013-12-11", "2013-12-25", rooms);
-
 **Esempio Response:**
 
 **REST**
-
+```json
 Response JSON:
 	{ 
 		"info": {
@@ -116,7 +99,7 @@ Response JSON:
 			]
 		}
 	}
-
+```
 **SOAP**
 
 	<?xml version="1.0" encoding="UTF-8" ?>
