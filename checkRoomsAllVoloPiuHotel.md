@@ -116,11 +116,11 @@
 
 **SOAP**
 
-	<checkRoomsSoloSoggiornoRS>
+	<checkRoomsVoloPiuHotelRS>
 		<response>
 			{ "info": { "key_hotel": "MML47746", "flights": { "apt_partenza": "BLQ", "apt_destino": "RMF", "volo_andata_data_partenza": "2013-11-25", "volo_andata_ora_partenza": "19:10", "volo_andata_ora_arrivo": "23:30", "volo_andata_data_arrivo": "2013-12-01", "volo_andata_sigla": "JN", "volo_andata_numero": "2625", "volo_ritorno_data_partenza": "2013-11-25", "volo_ritorno_ora_partenza": "13:20", "volo_ritorno_ora_arrivo": "17:50", "volo_ritorno_data_arrivo": "2013-12-01", "volo_ritorno_sigla": "JN", "volo_ritorno_numero": "2626", "prezzi_acc_adulti": "", "prezzi_acc_child": "", "prezzi_acc_infant": "138.90", "prezzi_acc_file": "", "key_volo_andata": "000247340", "key_volo_ritorno": "000247373", "scali1": "", "scali2": "", "classe_volo_1": "Y", "dispo_volo": "20" } }, "rooms": { "1": [ { "codice_hid": "DB", "codice_hid_ext": "Camera doppia", "netto": "0", "commissione": "15.00", "codice_trattamento": "AI", "codice_sistemazione": "DB", "prezzo": "1279.30", "prezzoPsPlus": "49.40", "commissione_imp": "130.50", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia" }, { "codice_hid": "DB", "codice_hid_ext": "Camera doppia", "netto": "0", "commissione": "15.00", "codice_trattamento": "HAI", "codice_sistemazione": "DB", "prezzo": "1335.30", "prezzoPsPlus": "49.40", "commissione_imp": "138.90", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia" } ] } }
 		</response>
-	</checkRoomsSoloSoggiornoRS>
+	</checkRoomsVoloPiuHotelRS>
 
 Per questa struttura la risposta mostra una sola tipologia di stanza. Ci possono essere strutture che offrono diverse tipologie di stanze: doppia standard (come questo caso), doppia superior, doppia vista mare, ecc.
 
@@ -131,12 +131,13 @@ Note:
 - i campi "key_volo_andata", "classe_volo_1", "key_volo_ritorno" sono obbligatori per concludere l'acquisto di una pratica mediante la funzione "bookingRoomsAll".
 
 **Output:**
+
 **info**: contiene due elementi:
 	-**key_hotel**: codice necessario per concludere l'acquisto di un pacchetto mediante la chimata a "bookingRoomsAll",
 	-**fllights**: contiene le informazioni associate al/ai volo/i
 	-**rooms**: informazioni sulle stanze
 
-Descrizione campi contenuti in "rooms":
+Descrizione campi contenuti in **rooms**:
 - **codice_hid**: sequenza di caratteri che identifica la stanza ed è obbligatorio per effettuare una prenotazione (vedere bookingRoomsAll)
 - **codice_hid_ext**: descrizione estesa del codice_hid
 - **netto**: può assumere i valori 0 oppure 1 ed è riferito al prezzo
@@ -151,7 +152,7 @@ Descrizione campi contenuti in "rooms":
 - **chd**: n° di bambini; il n° di adulti può essere ricavato dalla formula (pax - chd)
 - **desc_sistemazione**: descrizione aggiuntiva
 
-Parametri obbligatori per portare a termine una prenotazione (bookingRoomsAll) di un pacchetto:
+**Parametri obbligatori**:
 - key_hotel
 - key_volo_andata
 - classe_volo_1
