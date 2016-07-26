@@ -1,16 +1,10 @@
 #checkRooms: Solo Soggiorno
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
-|**Descrizione:**||
+|**Descrizione:**| usata per verificare la reale disponibilità delle stanze, mostrando le diverse tipologie e caratteristiche delle stesse. |
 |----------------||
-||usata per verificare la reale disponibilità delle stanze, mostrando le diverse tipologie e caratteristiche delle stesse.|
-|**Esempio Request:**|
+|**Esempio Request:**| Richiesta di una stanza per 2 adulti e una stanza per 2 adulti e 1 bambino di 5 anni. Il soggiorno inizia in data 11/12/2013 e termina in data 25/12/2013 presso la struttura Sharm Reef Resort di Scharm El Sheik (codice struttura 001MSS38120H)|
 |--------------------|
-|richiesta di una stanza per 2 adulti e una stanza per 2 adulti e 1 bambino di 5 anni. Il soggiorno inizia in data 11/12/2013 e termina in data 25/12/2013 presso la struttura Sharm Reef Resort di Scharm El Sheik (codice struttura 001MSS38120H)|
+ 
 |**REST**|**SOAP**|
 |{
 	"username": "00100",
