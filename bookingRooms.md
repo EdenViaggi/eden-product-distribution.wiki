@@ -37,7 +37,7 @@
 			]
 		},
 		{
-			"codice_hid": "AI"
+			"codice_hid": "AI",
 			"codice_trattamento": "C3",
 			"persons": [
 				{
