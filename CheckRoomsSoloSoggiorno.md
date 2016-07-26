@@ -109,44 +109,6 @@ Response JSON:
 		</response>
 	</checkRoomsSoloSoggiornoRS>
 
-Response XML:
-
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<info>
-		<key_hotel>MSS38120</key_hotel>
-	</info>
-	<rooms>
-		<1>
-			<codice_hid>DB</codice_hid>
-			<codice_hid_ext>Camera doppia</codice_hid_ext>
-			<netto>0</netto>
-			<commissione>5.00</commissione>
-			<codice_trattamento>AI</codice_trattamento>
-			<codice_sistemazione>DB</codice_sistemazione>
-			<prezzo>241.40</prezzo>
-			<prezzoPsPlus>49.40</prezzoPsPlus>
-			<commissione_imp>8.10</commissione_imp>
-			<disponibilita>5</disponibilita>
-			<pax>2</pax>
-			<chd>0</chd>
-			<desc_sistemazione>Camera doppia</desc_sistemazione>
-		</1>
-		<2>
-			<codice_hid>C3</codice_hid>
-			<codice_hid_ext>Camera 3 persone</codice_hid_ext>
-			<netto>0</netto>
-			<commissione>5.00</commissione>
-			<codice_trattamento>AI</codice_trattamento>
-			<codice_sistemazione>C3</codice_sistemazione>
-			<prezzo>312.10</prezzo>
-			<prezzoPsPlus>74.10</prezzoPsPlus>
-			<commissione_imp>9.65</commissione_imp>
-			<disponibilita>5</disponibilita>
-			<pax>3</pax>
-			<chd>1</chd>
-			<desc_sistemazione>Camera 3 persone</desc_sistemazione>
-		</2>
-	</rooms>
 
 La risposta mostra una soluzione per ogni camera richiesta.
 
