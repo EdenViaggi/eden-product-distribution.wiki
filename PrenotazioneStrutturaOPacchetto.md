@@ -1,0 +1,2 @@
+#Prenotazione Struttura o pAcchetto
+Una volta scelta la combinazione desiderata, vengono passate le informazioni dei passeggeri e confermata la pratica (bookingRooms, bookingRoomsAll). Vengono restituiti il codice pratica, l'importo di eventuali commissioni e il prezzo definitivo, che corrisponde al prezzo di vendita che Eden applicherà al cliente (all'agenzia se in regime netto, al cliente finale se commissionabile).

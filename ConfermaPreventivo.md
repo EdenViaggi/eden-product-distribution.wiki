@@ -1,0 +1,2 @@
+#Conferma Preventivo
+Una volta creato un preventivo è possibile confermarlo, tramite la chiamata bueyQuoteNR, indicando i parametri identificativi del preventivo precedentemente creato (idSessione e numPreventivo).

@@ -1,0 +1,2 @@
+#Flusso Solo Volo
+Sono disponibili chiamate che permettono di interrogare la disponibilità di voli da acquistare in modalità solo volo. Questo significa che saranno ricercabili e prenotabili solo i voli che prevedano disponibilità di posti dedicati a prenotazioni Solo Volo.
