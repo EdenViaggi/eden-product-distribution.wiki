@@ -1,25 +1,45 @@
 #getTransfert
-La funzione restituisce l'elenco dei transfert data una struttura alberghiera, un eroporto, una data di inizio e una data di fine soggiorno.
-E' necessario indicare l''identificativo della struttura prescelta (key_hotel), la data di arrivo all'aeroporto (data_inizio), la data di partenza dalla struttura ospitante (data_fine) e il codice IATA dell'aeroporto di arrivo (apt).
-L'elemento "transferts" contiene le informazioni relative ai singoli transfert.
-L'importo è da intendersi a persona.
 
-Sintassi:
-soap getTransgert(string username, string password, string key_hotel, date data_inizio, date data_fine, string apt, string lang)
+**Descrizione:** La funzione restituisce l'elenco dei transfert data una struttura alberghiera, un eroporto, una data di inizio e una data di fine soggiorno.
 
-Descrizione parametri:
+**Esempio Request:** Ricerca dei transfert presenti dall'aeroporto di OLBIA (codice IATA OLB) alla struttura MARINA COUNTRY e viceversa, per un soggiorno che inizia il 21/09/2013 e finisce il 26/09/2013.
 
-username/password: username e password assegnati
-key_hotel: indica l'id della struttura presso la quale il cliente vuole soggiornare
-data_inizio/fine: data di inizio/fine soggiorno; formato YYYY-MM-DD (2013-07-10)
-apt: codice IATA dell'aeroporto di arrivo
-lang: lingua in cui si vogliono prelevare le informazioni; facoltativo
+**REST** 
+```json
+{
+	"username": "00100",
+	"password": "XXXXXX",
+	"key_hotel": "71838",
+	"data_inizio": "2013-09-21",
+	"data_fine": "2013-09-26",
+	"apt": "OLB"
+}
+```
 
-	client = new SoapClient("http://195.96.200.202/webservice/ws/service");
-	res = client.getTransfert("00100, "XXXXXX", "71838", "2013-09-21", "2013-09-26", "OLB");
+**SOAP**
 
-Risposta JSON (esito positivo):
+	<getTransfertRQ>
+		<username>00100</username>
+		<password>XXXXXX</password>
+		<key_hotel>71838</key_hotel>
+		<data_inizio>2013-12-11</data_inizio>
+		<data_fine>2013-12-25</data_fine>
+		<apt>OLDB</apt>
+	</getTransfertRQ> 
 
+**Input:**
+- **username**
+- **password**
+- **key_hotel**: indica l'id della struttura presso la quale il cliente vuole soggiornare; **obbligatorio**
+- **data_inizio/fine**: data di inizio/fine soggiorno; formato YYYY-MM-DD (2013-07-10); **obbligatori**
+- **apt**: codice IATA dell'aeroporto di arrivo; **obbligatorio**
+- **lang**: lingua in cui si vogliono prelevare le informazioni; facoltativo
+
+
+**Esempio Response:**
+
+**REST (esito positivo)**
+```json
 {
 	"status":"OK",
 	"transferts": [
@@ -57,44 +77,22 @@ Risposta JSON (esito positivo):
 		}
 	]
 }
+```
 
-Risposta XML (esito positivo):
+**SOAP (esito positivo)**
 
-	<status>OK</status>
-	<transferts>
-		<descrizione>Auto 1/3 posti</descrizione>
-		<persone>03</persone>
-		<importoAd>138,00</importoAd>
-		<importoTipo>T</importoTipo>
-		<importoCh>0,01</importoCh>
-		<etaChild>12</etaChild>
-		<importoIn>0,01</importoIn>
-		<etaInfant>2</etaInfant>
-		<keyvendita>1130921AOLBHORMA1303000000003000000000</keyvendita>
-		<dataTransfert>21/09/2013</dataTransfert>
-		<pickupDa>A</pickupDa>
-		<servizioDa>OLBIA</servizioDa>
-		<pickupA>H</pickupA>
-		<servizioA>EDEN VILLAGE MARINA COUNTRY</servizioA>
-	</transferts>
-	<transferts>
-		<descrizione>Auto 1/3 posti</descrizione>
-		<persone>03</persone>
-		<importoAd>138,00</importoAd>
-		<importoTipo>T</importoTipo>
-		<importoCh>0,01</importoCh>
-		<etaChild>12</etaChild>
-		<importoIn>0,01</importoIn>
-		<etaInfant>2</etaInfant>
-		<keyvendita>1130926AOLBHORMA1301000000003000000000</keyvendita>
-		<dataTransfert>26/09/2013</dataTransfert>
-		<pickupDa>H</pickupDa>
-		<servizioDa>EDEN VILLAGE MARINA COUNTRY</servizioDa>
-		<pickupA>A</pickupA>
-		<servizioA>OLBIA</servizioA>
-	</transferts>
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<getTransfertRS>
+		<response>
+			{ "status":"OK", "transferts": [ { "descrizione":"Auto 1/3 posti", "persone":"03", "importoAd":"138,00", "importoTipo":"T", "importoCh":"0,01", "etaChild":"12", "importoIn":"0,01", "etaInfant":"2", "keyvendita":"1130921AOLBHORMA1303000000003000000000", "dataTransfert":"21/09/2013", "pickupDa":"A", "servizioDa":"OLBIA", "pickupA":"H", "servizioA":"EDEN VILLAGE MARINA COUNTRY" }, { "descrizione":"Auto 1/3 posti", "persone":"03", "importoAd":"138,00", "importoTipo":"T", "importoCh":"0,01", "etaChild":"12", "importoIn":"0,01", "etaInfant":"2", "keyvendita":"1130926AOLBHORMA1301000000003000000000", "dataTransfert":"26/09/2013", "pickupDa":"H", "servizioDa":"EDEN VILLAGE MARINA COUNTRY", "pickupA":"A", "servizioA":"OLBIA" } ] }
+		</response>
+	</getTransfertRS>
 
-Descrizione dei campi:
+
+L'elemento "transferts" contiene le informazioni relative ai singoli transfert.
+L'importo è da intendersi a persona.
+
+**Output:**
 - **descrizione**: descrizione della tipologia di transfert proposto
 - **persone**: identifica il numero di persone del transfert. **attenzione**: non indica il n° di persone che stiamo chiedendo nella prenotazione, ma il n° di persone per cui il transfert è stato concepito. Alcuni servizi sono per più persone, a prescindere poi da quelle effettive che lo utilizzeranno. Esempio: servizio di transfert [macchina da 4 persone] avrà sempre lo stesso costo, a prescindere che ad usufruirne saranno 1,2,3 o 4 persone.
 - **importoAd**: indica l'importo del transfert
