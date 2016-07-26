@@ -9,7 +9,6 @@
 {
 	"username": "00100",
 	"password": "XXXXXX",
-	"codice_struttura": "001MSS72047H",
 	"data_inizio": "2013-12-11",
 	"data_fine": "2013-12-25",
 	"key_hotel": "MAI78706",
@@ -63,7 +62,6 @@
 	<bookingRoomsRQ>
 		<username>00100</username>
 		<password>XXXXXX</password>
-		<codice_struttura>001MSS72047H</codice_struttura>
 		<data_inizio>2013-12-11</data_inizio>
 		<data_fine>2013-12-25</data_fine>
 		<rooms>
@@ -125,9 +123,9 @@
 		- **phone**: numero di telefono dell'ospite; può essere vuoto, ma deve essere sempre dichiarato;
 		- **cf**: codice fiscale dell'ospite; può essere vuoto, ma deve essere sempre dichiarato
 - **psplus**: facoltativo; se non settato il sistema imposta il suo valore a true; serve per considerare o meno l'importo per l'assicurazione facoltativa (Prenota Sicuro Plus)
-- **keyTransfertA**: facoltativo; indica l'eventuale codice del transfert dall'aeroporto alla struttura alberghiera; corrisponde al codice keyvendita restituito dalla funzione getTransfert
-- **keyTransfertR**: facoltativo; indica l'eventuale codice del transfert dalla struttura alberghiera all'aeroporto; corrisponde al codice keyvendita restituito dalla funzione getTransfert.
-
+- **key_volo_andata**: codice identificativo del volo di andata; si ottiene dalla funzione checkRoomsAll
+- **classe_volo_1**: codice identificatiivo della classe dela volo; si ottiene dalla funizone checkRoomsAll
+- **key_volo_ritorno**: codice identificativo del volo di ritorno; si ottiene dalla funzione checkRoomsAll
 
 **Esempio Response:**
 
