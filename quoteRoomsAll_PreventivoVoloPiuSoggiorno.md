@@ -75,7 +75,7 @@
 
 **SOAP** 
 
-	<bookingRoomsRQ>
+	<quoteRoomsAllRQ>
 		<username>00100</username>
 		<password>XXXXXX</password>
 		<data_inizio>2013-12-11</data_inizio>
@@ -138,7 +138,7 @@
 		<key_volo_andata>000247340</key_volo_andata>
 		<classe_volo_1>Y</classe_volo_1>
 		<key_volo_ritorno>000247373</key_volo_ritorno>
-	</bookingRoomsRQ> 
+	</quoteRoomsAllRQ> 
 
 **Input:**
 - **username/password:** username e password assegnati
