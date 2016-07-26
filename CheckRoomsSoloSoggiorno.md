@@ -1,26 +1,26 @@
 #checkRooms: Solo Soggiorno
 
-|---|---|
-| **Descrizione:** | usata per verificare la reale disponibilità delle stanze, mostrando le diverse tipologie e caratteristiche delle stesse. |
-|**Esempio Request:**| Richiesta di una stanza per 2 adulti e una stanza per 2 adulti e 1 bambino di 5 anni.\ Il soggiorno inizia in data 11/12/2013 e termina in data 25/12/2013 presso la struttura Sharm Reef Resort di Scharm El Sheik (codice struttura 001MSS38120H)| 
-| **REST** | **SOAP** |
-|{\
-	"username": "00100",\
-	"password": "XXXXXX",\
-	"codice_struttura": "001MSS72047H",\
-	"data_inizio": "2013-12-11",\
-	"data_fine": "2013-12-25",\
-	"rooms": [\
-		{\
-			"adults": 2\
-		},\
-		{\
-			"adults": 2,\
-			"childs": "5"\
-		}\
-	]\
-}|
+**Descrizione:** usata per verificare la reale disponibilità delle stanze, mostrando le diverse tipologie e caratteristiche delle stesse.
+**Esempio Request:** Richiesta di una stanza per 2 adulti e una stanza per 2 adulti e 1 bambino di 5 anni. Il soggiorno inizia in data 11/12/2013 e termina in data 25/12/2013 presso la struttura Sharm Reef Resort di Scharm El Sheik (codice struttura 001MSS38120H) 
+**REST** 
+{
+	"username": "00100",
+	"password": "XXXXXX",
+	"codice_struttura": "001MSS72047H",
+	"data_inizio": "2013-12-11",
+	"data_fine": "2013-12-25",
+	"rooms": [
+		{
+			"adults": 2
+		},
+		{
+			"adults": 2,
+			"childs": "5"
+		}
+	]
+}
 
+**SOAP**
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<checkRoomsSoloSoggiornoRQ>
 		<username>00100</username>
@@ -37,7 +37,7 @@
 				<childs>5</childs>
 			</room>
 		</rooms>
-	</checkRoomsSoloSoggiornoRQ> |
+	</checkRoomsSoloSoggiornoRQ> 
 
 	
 
