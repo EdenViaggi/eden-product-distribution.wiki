@@ -1,21 +1,40 @@
 #getInfos - Descrizione Strutture
-Le informazioni dettagliate sulle strutture di Eden Viaggi possono essere ottenute con la chiamata alla procedura getInfos(), la quale restituisce un elenco di link a files html contenenti le descrizioni.
 
-Sintassi:
-soap getInfos(String username, String password, String ids, String lang)
 
-Parametri:
-- username/password: username e password assegnati
-- ids: facoltativo; se NON presente, la procedura restituisce un elenco di link alle descrizioni di tutte le strutture. Se presente, DEVE essere un stringa contenente gli id (separati da virgola) delle strutture di Eden Viaggi (campo id) ottenuti dalla chiamata a getHotels vista precedentemente
-- lang: facoltativo; lingua in cui si vogliono prelevare le informazioni
+**Descrizione:** Le informazioni dettagliate sulle strutture di Eden Viaggi possono essere ottenute con la chiamata alla procedura getInfos(), la quale restituisce un elenco di link a files html contenenti le descrizioni.
 
-Esempio (ricerca di tutte le descrizioni):
 
-client = new SoapClient("http://195.96.200.202/webservice/Ws/service");
-res = client.getInfos("00100", "XXXXXX", "it");
+**Esempio Request:** 
 
-Risposta JSON:
+**REST** 
+```json
+{
+	"username": "00100",
+	"password": "XXXXXX",
+	"ids": "72275,80007",
+	"lang": "it"
+}
+```
 
+**SOAP**
+
+	<getInfosRQ>
+		<username>00100</username>
+		<password>XXXXXX</password>
+		<ids>72275,80007</ids>
+		<lang>it</lang>
+	</getInfosRQ>
+
+**Input:**:
+- **username/password:** username e password assegnati
+- **ids:** facoltativo; se NON presente, la procedura restituisce un elenco di link alle descrizioni di tutte le strutture. Se presente, DEVE essere un stringa contenente gli id (separati da virgola) delle strutture di Eden Viaggi (campo id) ottenuti dalla chiamata a getHotels vista precedentemente
+- **lang:** facoltativo; lingua in cui si vogliono prelevare le informazioni
+
+
+**Esempio Response:** 
+
+**REST (ricerca di tutte le descrizioni)** 
+```json
 [
 	{
 		"id": "1000",
@@ -23,25 +42,20 @@ Risposta JSON:
 	},
 	...
 ]
+```
 
-Risposta XML:
+**SOAP (ricerca di tutte le descrizioni)**
 
-	<0>
-		<id>1000</id>
-		<link>http://a.b.c.d/info/fheyh.html</link>
-	</0>
-	...
-	<n>
-		...
-	</n>
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<getInfosRS>
+		<response>
+			[ { "id": "1000", "link": "http://a.b.c.d/info/fheyh.html" }, ... ]
+		</response>
+	</getInfosRS>
 
-Esempio (ricerca descrizione per due strutture):
 
-	client = new SoapClient("http://195.96.200.202/webservice/Ws/service"); 
-	res = client.getInfos("00100", "XXXXXX", ids);
-
-Risposta JSON:
-
+**REST (ricerca descrizione per due strutture)** 
+```json
 [
 	{
 		"id": "72275",
@@ -52,14 +66,13 @@ Risposta JSON:
 		"link": "http://195.96.200.202/info/19190.html"
 	}
 ]
+```
 
-Risposta XML:
+**SOAP (ricerca descrizione per due strutture)**
 
-	<0>
-		<id>72275</id>
-		<link>http://195.96.200.202/info/18965.html</link>
-	</0>
-	<1>
-		<id>80007</id>
-		<link>http://195.96.200.202/info/19190.html</link>
-	</1>
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<getInfosRS>
+		<response>
+			{ "id": "72275", "link": "http://195.96.200.202/info/18965.html" }, { "id": "80007", "link": "http://195.96.200.202/info/19190.html" }
+		</response>
+	</getInfosRS>
