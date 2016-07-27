@@ -80,7 +80,7 @@
 	- **phone:** numero di telefono dell'ospite; può essere vuoto, ma deve essere sempre dichiarato;
 	- **cf:** codice fiscale dell'ospite; può essere vuoto, ma deve essere sempre dichiarato
 
-**Esempio Request:** 
+**Esempio Response:** 
 
 **REST (esito positivo)** 
 ```json
