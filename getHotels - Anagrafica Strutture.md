@@ -62,11 +62,11 @@
 **SOAP (esito positivo)**
 
 	<?xml version="1.0" encoding="UTF-8" ?>
-	<bookEdenFlyRS>
+	<getHotelsRS>
 		<response>
 			{ "0": { "id": "72145", "program": "MKR", "name": "Pensione Esperida", "type": "Aparthotel", "publication_name": "MARGO' GRECIA 2013", "publication_type": "margo_greciaturchia", "table_name": "", "category": "Chiavi 2 ", "indirizzo": ".", "zip_code": "", "latitude": "35.4748670", "longitude": "27.1908570", "phone": "", "fax": "", "number_of_rooms": "0", "currency": "EUR", "credit_card_accepted": "", "checkin_time": "", "checkout_time": "", "min_price": "", "max_price": "", "id_loc": "311" }, ... }
 		</response>
-	</bookEdenFlyRS>
+	</getHotelsRS>
 
 Ogni blocco rappresenta una struttura con le proprie generalità. 
 
