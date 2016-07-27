@@ -72,6 +72,7 @@
 	<getImagesRS>
 		<response>
 			[ { "id": "72081", "index": "0", "link": "http://195.96.200.202/images/3174/51694_Hotel_Punta_Arabi_Club_Es_Canar_z_.jpg" }, { "id": "72081", "index": "1", "link": "http://195.96.200.202/images/3174/53250_Hotel_Punta_Arabi_Club_Es_Canar_z_.jpg" }, { "id": "72081", "index": "0", "link": "http://195.96.200.202/images/3174/49216_Hotel_Punta_Arabi_Club_Es_Canar_z_.jpg" }, { "id": "56109", "index": "1", "link": "http://195.96.200.202/images/6944/93901_Residence_Villaggio_Turistico_Defensola Vieste_z_.jpg" }, { "id": "56109", "index": "0", "link": "http://195.96.200.202/images/6944/93902_Residence_Villaggio_Turistico_Defensola_Vieste_z_.jpg" } ]
+		</response>
 	</getImagesRS>
 
 **Output:**
