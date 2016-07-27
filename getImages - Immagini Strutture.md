@@ -2,6 +2,7 @@
 
 
 **Descrizione:** Le immagini delle strutture di Eden Viaggi possono essere ottenute con la chiamata alla procedura getImages(): viene restituito iun elenco di link verso le immagini relative alle strutture.
+
 **NB: le immagini presenti agli indirizzi restituite devono essere scaricate e importate sul proprio sistema.**
 
 
