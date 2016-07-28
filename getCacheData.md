@@ -209,8 +209,8 @@ In base ai parametri richiesti (luogo di destinazione, data inizio e fine soggio
   </1>
 
 
-  <getCacheDataRS>
+  <getCacheDataAllRS>
     <response>
       { "error": "No structures found" }
     </response>
-  </getCacheDataRS>
+  </getCacheDataAllRS>
