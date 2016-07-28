@@ -44,7 +44,7 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 
 **Esempio Response:**
 
-**REST (esito positivo)**
+**REST**
 ```json
 	{
 	  "0": {
@@ -59,7 +59,7 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 	}
 ```
 
-**SOAP (esito positivo)**
+**SOAP**
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getPlacesRS>
@@ -71,3 +71,51 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 **Output:**
 - **id:** identificativo della località
 - **name:** nome della località
+
+**Esempio Request & Response Errati: credenziali errate**
+
+**REST**
+```json
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":""
+      }
+   },
+   {  
+      "core":{  
+         "lang":"it"
+      }
+   }
+]
+
+
+{
+  "error": "Invalid Username/Password!"
+}
+```
+
+**SOAP**
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<getPlacesRQ>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password></password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+		</core>
+	</1>
+	</getPlacesRQ>
+
+
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<getPlacesRS>
+		<response>
+			{ "error": "Invalid Username/Password!" }
+		</response>
+	</getPlacesRS>
