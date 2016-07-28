@@ -21,7 +21,7 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 	]
 ```
 **SOAP**
-
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getPlacesRQ>
 	<0>
@@ -36,6 +36,7 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 		</core>
 	</1>
 	</getPlacesRQ>
+```
 
 **Input:**
 - **username**
@@ -60,13 +61,14 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 ```
 
 **SOAP**
-
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getPlacesRS>
 		<response>
 			{ "0": { "id": "2", "name": "Croazia" }, "1": { "id": "7", "name": "Sicilia - Italia" }, ... }
 		</response>
 	</getPlacesRS>
+```
 
 **Output:**
 - **id:** identificativo della località
@@ -97,6 +99,7 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 ```
 
 **SOAP**
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getPlacesRQ>
 	<0>
@@ -119,3 +122,4 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 			{ "error": "Invalid Username/Password!" }
 		</response>
 	</getPlacesRS>
+```
