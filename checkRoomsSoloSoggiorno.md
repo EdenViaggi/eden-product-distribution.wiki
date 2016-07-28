@@ -143,19 +143,19 @@ usata per verificare la reale disponibilità delle stanze, mostrando le diverse 
 - **info:** contiene generalitù relative alla struttura ed i dati specifici che serviranno per verificare l'effettiva disponibilità della struttura (chiamata alla funzione *checkRooms*):
   - **key_hotel:** codice richiesto dalla funzione *bookingRooms* per effettuare la prenotazione
 - **rooms:** array di *room* che contiene le generalità delle stanze richieste:
-- **codice_hid**: sequenza di caratteri che identifica la stanza ed è richiesto (obbligatorio) per effettuare una prenotazione
-- **codice_hid_ext**: descrizione estesa del **"codice_hid"**
-- **netto**: può assumere i valori 0 oppure 1 ed è riferito al **"prezzo"**
-- **commissioni**: indica il valore della commissione in percentuale;
-- **commissione_imp**: indica l'importo della commissione
-- **codice_trattamento**: sigla che definisce il trattamento applicato durante il soggiorno. Un elenco completo dei trattamenti si può ottenere mediante la funzione "getTratments"; questo valore deve essere usato in fase di prenotazione e/o richiesta preventivo
-- **codice_sistemazione**: codice che identifica la descrizione estesa della stanza; fare riferimento ai valori restituiti dalla funzione "getAccomodations" per le descrizioni esete
-- **prezzo**: indica l'importo totale per il soggiorno nel periodo richiesto con i trattamenti riportati; Nell'importo presentato è inclusa la quota assicurazione "prenota Sicuro Plus" e l'assicurazione obbligatoria;
-- **prezzoPsPlus**: importo dell'assicurazione facoltativa (Prenota Sicuro Plus) gia inclusa nel **prezzo** al punto sopra
-- **disponibilità**: n° di stanze ancora disponibili presso la struttura
-- **pax**: n° totale di persone (bambini inclusi)
-- **chd**: n° di bambini; il numero di adulti è dato dalla formula: pax - chd
-- **desc_sistemazione**: un ulteriore descrizione
+	- **codice_hid**: sequenza di caratteri che identifica la stanza ed è richiesto (obbligatorio) per effettuare una prenotazione
+	- **codice_hid_ext**: descrizione estesa del **"codice_hid"**
+	- **netto**: può assumere i valori 0 oppure 1 ed è riferito al **"prezzo"**
+	- **commissioni**: indica il valore della commissione in percentuale;
+	- **commissione_imp**: indica l'importo della commissione
+	- **codice_trattamento**: sigla che definisce il trattamento applicato durante il soggiorno. Un elenco completo dei trattamenti si può ottenere mediante la funzione "getTratments"; questo valore deve essere usato in fase di prenotazione e/o richiesta preventivo
+	- **codice_sistemazione**: codice che identifica la descrizione estesa della stanza; fare riferimento ai valori restituiti dalla funzione "getAccomodations" per le descrizioni esete
+	- **prezzo**: indica l'importo totale per il soggiorno nel periodo richiesto con i trattamenti riportati; Nell'importo presentato è inclusa la quota assicurazione "prenota Sicuro Plus" e l'assicurazione obbligatoria;
+	- **prezzoPsPlus**: importo dell'assicurazione facoltativa (Prenota Sicuro Plus) gia inclusa nel **prezzo** al punto sopra
+	- **disponibilità**: n° di stanze ancora disponibili presso la struttura
+	- **pax**: n° totale di persone (bambini inclusi)
+	- **chd**: n° di bambini; il numero di adulti è dato dalla formula: pax - chd
+	- **desc_sistemazione**: un ulteriore descrizione
 
 **Esempio Request & Response Errati: codice_struttura errato**
 
