@@ -35,7 +35,6 @@ In base ai parametri richiesti (luogo di destinazione, data inizio e fine soggio
 ```
 
 **SOAP**
-  <?xml version="1.0" encoding="UTF-8" ?>
   <0>
     <auth>
       <username>24515</username>
@@ -114,7 +113,6 @@ In base ai parametri richiesti (luogo di destinazione, data inizio e fine soggio
 
 **SOAP (esito positivo)**
 
-  <?xml version="1.0" encoding="UTF-8" ?>
   <getCacheDataRS>
     <response>
       { "0": [ { "info": { "codice_struttura": "001HMY79202H", "model": "Family Club", "denominazione": "Hotel Marina Club", "localita": "BAIA DOMIZIA", "regione": "Campania", "nazione": "ITALIA", "prezzi_acc_adulti": "0.00", "prezzi_acc_child": "0.00", "linea": "E" } }, { "rooms": [ { "cod_trattamento": "BB ", "cd_sistemazione": "TB PIN", "pax": "3", "chd": "1", "best_price": "760.66", "totalePratica": "1109.10", "importoCommissionabile": "760.66", "importoCommissioni": "22.82", "prenotaSicuro": "140.00", "prenotaSicuroPlus": "41.10", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00" } ] } ], "lang": "it" }
@@ -185,7 +183,6 @@ In base ai parametri richiesti (luogo di destinazione, data inizio e fine soggio
 
 **SOAP**
 
-  <?xml version="1.0" encoding="UTF-8" ?>
   <0>
     <auth>
       <username>24515</username>
@@ -211,7 +208,7 @@ In base ai parametri richiesti (luogo di destinazione, data inizio e fine soggio
     </core>
   </1>
 
-  <?xml version="1.0" encoding="UTF-8" ?>
+
   <getCacheDataRS>
     <response>
       { "error": "No structures found" }
