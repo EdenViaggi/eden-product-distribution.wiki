@@ -1,52 +1,68 @@
-#checkRooms: Solo Soggiorno
+**Descrizione:** 
 
-**Descrizione:** usata per verificare la reale disponibilità delle stanze, mostrando le diverse tipologie e caratteristiche delle stesse.
+usata per verificare la reale disponibilità delle stanze, mostrando le diverse tipologie e caratteristiche delle stesse.
 
 **Esempio Request:** Richiesta di una stanza per 2 adulti e una stanza per 2 adulti e 1 bambino di 5 anni. Il soggiorno inizia in data 11/12/2013 e termina in data 25/12/2013 presso la struttura Sharm Reef Resort di Scharm El Sheik (codice struttura 001MSS38120H)
 
 **REST** 
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"codice_struttura": "001MSS72047H",
-	"data_inizio": "2013-12-11",
-	"data_fine": "2013-12-25",
-	"rooms": [
-		{
-			"adults": 2
-		},
-		{
-			"adults": 2,
-			"childs": "5"
-		}
-	]
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "codice_struttura":"001HMY79202H",
+         "lang":"it",
+         "data_inizio":"2016-10-09",
+         "data_fine":"2016-10-16",
+         "rooms":[  
+            {  
+               "adults":2,
+               "childs":[  
+                  3
+               ]
+            },
+            {  
+               "adults":2
+            }
+         ]
+      }
+   }
+]
 ```
 **SOAP** 
-
-	<checkRoomsSoloSoggiornoRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<codice_struttura>001MSS72047H</codice_struttura>
-		<data_inizio>2013-12-11</data_inizio>
-		<data_fine>2013-12-25</data_fine>
-		<rooms>
-			<room>
+```xml
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<codice_struttura>001HMY79202H</codice_struttura>
+			<lang>it</lang>
+			<data_inizio>2016-10-09</data_inizio>
+			<data_fine>2016-10-16</data_fine>
+			<rooms>
 				<adults>2</adults>
-			</room>
-			<room>
+				<childs>3</childs>
+			</rooms>
+			<rooms>
 				<adults>2</adults>
-				<childs>5</childs>
-			</room>
-		</rooms>
-	</checkRoomsSoloSoggiornoRQ> 
-
+			</rooms>
+		</core>
+	</1>
+```
 	
 **Input:**
 - **username**
 - **password**
-- **codice_struttura**: identificativo della struttura presso la quale il cliente vuole soggiornare (codice ottenuto dalla funzione "getCacheData")
+- **codice_struttura**: id della struttura della quale si vuole verificare l'effettiva disponibilità (codice ottenuto dalla funzione "getCacheData")
 - **data_inizio**: formato YYYY-MM-DD (2012-07-10)
 - **data_fine**: formato YYYY-MM-DD (2012-07-10)
 - **rooms**: tipologia di camera (la struttura di questo elemento è **IDENTICA** a quella della funzione "getCacheData")
@@ -57,63 +73,75 @@
 
 **REST**
 ```json
-	{ 
-		"info": {
-			"key_hotel": "MSS38120"
-		},
-		"rooms": {
-			"1": [
-				{
-					"codice_hid": "DB",
-					"codice_hid_ext": "Camera doppia",
-					"netto": "0",
-					"commissione": "5.00",
-					"codice_trattamento": "AI",
-					"codice_sistemazione": "DB",
-					"prezzo": "241.40",
-					"prezzoPsPlus": "49.40",
-					"commissione_imp": "8.10",
-					"disponibilita": "5",
-					"pax": "2",
-					"chd": "0",
-					"desc_sistemazione": "Camera doppia"
-				}
-			],
-			"2": [
-				{
-					"codice_hid": "C3",
-					"codice_hid_ext": "Camera 3 persone",
-					"netto": "0",
-					"commissione": "5.00",
-					"codice_trattamento": "AI",
-					"codice_sistemazione": "C3",
-					"prezzo": "312.10",
-					"prezzoPsPlus": "74.10",
-					"commissione_imp": "9.65",
-					"disponibilita": "5",
-					"pax": "3",
-					"chd": "1",
-					"desc_sistemazione": "Camera 3 persone"
-				}
-			]
-		}
-	}
+{
+  "info": {
+    "key_hotel": "HMY79202"
+  },
+  "rooms": {
+    "1": [
+      {
+        "codice_hid": "TB PIN",
+        "codice_hid_ext": "Camera doppia con 3°letto vista pineta",
+        "netto": "0",
+        "commissione": "13.00",
+        "codice_trattamento": "BB",
+        "codice_sistemazione": "TB PIN",
+        "prezzo": "561.10",
+        "prezzoPsPlus": "41.10",
+        "commissione_imp": "57.72",
+        "disponibilita": "5",
+        "pax": "3",
+        "chd": "1",
+        "desc_sistemazione": "Camera doppia con 3°letto vista pineta",
+        "prenota_sicuro": "76.00",
+        "ad_valutari": "0.00",
+        "ad_carburante": "0.00",
+        "carbon_tax": "0.00",
+        "quotaBase": "444.00",
+        "importoCommissionabile": "444.00"
+      },
+      {
+        "codice_hid": "TB VM",
+        "codice_hid_ext": "Camera doppia con 3°letto vista mare",
+        "netto": "0",
+        "commissione": "13.00",
+        "codice_trattamento": "BB",
+        "codice_sistemazione": "TB VM",
+        "prezzo": "633.10",
+        "prezzoPsPlus": "41.10",
+        "commissione_imp": "67.08",
+        "disponibilita": "5",
+        "pax": "3",
+        "chd": "1",
+        "desc_sistemazione": "Camera doppia con 3°letto vista mare",
+        "prenota_sicuro": "76.00",
+        "ad_valutari": "0.00",
+        "ad_carburante": "0.00",
+        "carbon_tax": "0.00",
+        "quotaBase": "516.00",
+        "importoCommissionabile": "516.00"
+      },
+      ...
+    ],
+    ...
+  }
+}
 ```
 **SOAP**
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<checkRoomsSoloSoggiornoRS>
 		<response>
-			{ "info": { "key_hotel": "MSS38120" }, "rooms": { "1": [ { "codice_hid": "DB", "codice_hid_ext": "Camera doppia", "netto": "0", "commissione": "5.00", "codice_trattamento": "AI", "codice_sistemazione": "DB", "prezzo": "241.40", "prezzoPsPlus": "49.40", "commissione_imp": "8.10", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia" } ], "2": [ { "codice_hid": "C3", "codice_hid_ext": "Camera 3 persone", "netto": "0", "commissione": "5.00", "codice_trattamento": "AI", "codice_sistemazione": "C3", "prezzo": "312.10", "prezzoPsPlus": "74.10", "commissione_imp": "9.65", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera 3 persone" } ] } }
+			{ "info": { "key_hotel": "HMY79202" }, "rooms": { "1": [ { "codice_hid": "TB PIN", "codice_hid_ext": "Camera doppia con 3°letto vista pineta", "netto": "0", "commissione": "13.00", "codice_trattamento": "BB", "codice_sistemazione": "TB PIN", "prezzo": "561.10", "prezzoPsPlus": "41.10", "commissione_imp": "57.72", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "quotaBase": "444.00", "importoCommissionabile": "444.00" }, { "codice_hid": "TB VM", "codice_hid_ext": "Camera doppia con 3°letto vista mare", "netto": "0", "commissione": "13.00", "codice_trattamento": "BB", "codice_sistemazione": "TB VM", "prezzo": "633.10", "prezzoPsPlus": "41.10", "commissione_imp": "67.08", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "quotaBase": "516.00", "importoCommissionabile": "516.00" }, ... ], ... } }
 		</response>
 	</checkRoomsSoloSoggiornoRS>
 
 
-La risposta mostra una soluzione per ogni camera richiesta.
-
-**Output:**
-**key_hotel**: è l'id della struttura; necessario per portare a termine l'acquisto di una pratica. Viene rihiesto in input dalle funzioni "bookingRooms" e "getQuoteSSO";
-**codice_hid**: sequenza di caratteri che identifica la stanza ed è richiesto (obbligatorio) per effettuare una prenotazione
+**Output**
+- **info:** contiene generalitù relative alla struttura ed i dati specifici che serviranno per verificare l'effettiva disponibilità della struttura (chiamata alla funzione *checkRooms*):
+  - **key_hotel:** codice richiesto dalla funzione *bookingRooms* per effettuare la prenotazione
+- **rooms:** array di *room* che contiene le generalità delle stanze richieste:
+  **codice_hid**: sequenza di caratteri che identifica la stanza ed è richiesto (obbligatorio) per effettuare una prenotazione
 **codice_hid_ext**: descrizione estesa del **"codice_hid"**
 **netto**: può assumere i valori 0 oppure 1 ed è riferito al **"prezzo"**
 *+commissioni**: indica il valore della commissione in percentuale;
@@ -127,7 +155,77 @@ La risposta mostra una soluzione per ogni camera richiesta.
 **chd**: n° di bambini; il numero di adulti è dato dalla formula: pax - chd
 **desc_sistemazione**: un ulteriore descrizione
 
-Parametri obbligatori:
-- **kay_hotel**
-- **codice_hid**
-- **codice_trattamento**
+**Esempio Request & Response Errati: codice_struttura errato**
+
+**REST**
+```json
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "codice_struttura":"001MSS81365H",
+         "lang":"it",
+         "data_inizio":"2016-10-09",
+         "data_fine":"2016-10-16",
+         "rooms":[  
+            {  
+               "adults":2,
+               "childs":[  
+                  3
+               ]
+            },
+            {  
+               "adults":2
+            }
+         ]
+      }
+   }
+]
+
+
+{
+  "info": {
+    "key_hotel": "MSS81365"
+  },
+  "rooms": {
+    "1": [],
+    "2": []
+  }
+}
+```
+
+**SOAP**
+```xml
+  <0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<codice_struttura>001MSS81365H</codice_struttura>
+			<lang>it</lang>
+			<data_inizio>2016-10-09</data_inizio>
+			<data_fine>2016-10-16</data_fine>
+			<rooms>
+				<adults>2</adults>
+				<childs>3</childs>
+			</rooms>
+			<rooms>
+				<adults>2</adults>
+			</rooms>
+		</core>
+	</1>
+
+  <getCacheDataDepRS>
+    <response>
+      { "info": { "key_hotel": "MSS81365" }, "rooms": { "1": [], "2": [] } }
+    </response>
+  </getCacheDataDepRS>
+```
