@@ -1,5 +1,3 @@
-Pacchetti volo + hotel
-
 **Descrizione:** Una volta identificato il pacchetto che si vuole acquistare, è necessario verificare la reale disponibilità delle stanze e dei posti aerei, controllando le diverse tipologie e caratteristiche delle stanze e le informazioni associate ai voli.
 
 **Esempio Request:** 
