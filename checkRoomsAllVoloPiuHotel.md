@@ -66,9 +66,10 @@ Pacchetti volo + hotel
 **Input:**
 - **username**
 - **password**
-- **codice_struttura**: id della struttura della quale si vuole verificare l'effettiva disponibilità (codice ottenuto dalla funzione "getCacheData")
+- **codice_struttura**: id della struttura della quale si vuole verificare l'effettiva disponibilità (codice ottenuto dalla funzione "getCacheDataAll")
 - **data_inizio**: formato YYYY-MM-DD (2012-07-10)
 - **data_fine**: formato YYYY-MM-DD (2012-07-10)
+- **aeroporto:** codice IATA dell'aeroporto
 - **rooms:** array di oggetti di tipo *room* (max 4 camere per chiamata). Ogni *room* contiene il numero di adulti (**adults**) e le età degli eventuali bambini (**childs**).
 - **lang**
 
@@ -166,10 +167,6 @@ Pacchetti volo + hotel
 	</checkRoomsVoloPiuHotelRS>
 ```
 
-Per questa struttura la risposta mostra una sola tipologia di stanza. Ci possono essere strutture che offrono diverse tipologie di stanze: doppia standard (come questo caso), doppia superior, doppia vista mare, ecc.
-
-Si noti che la struttura ha due tipologie di stanza doppia, le quali rendono differente il prezzo totale del pacchetto. Questa differenza è da attribuirse al trattamento: AI o HAI.
-
 Note:
 - i valori con prefisso "prezzi_acc_" si riferiscono ai prezzi accessori (oneri) legati al volo e sono già inclusi nel campo prezzo;
 - i campi "key_volo_andata", "classe_volo_1", "key_volo_ritorno" sono obbligatori per concludere l'acquisto di una pratica mediante la funzione "bookingRoomsAll".
@@ -180,21 +177,22 @@ Note:
 	- **key_hotel**: codice necessario per concludere l'acquisto di un pacchetto mediante la chimata a "bookingRoomsAll",
 	- **fllights**: contiene le informazioni associate al/ai volo/i
 	- **rooms**: informazioni sulle stanze
+- **rooms**:
+	- **codice_hid**: sequenza di caratteri che identifica la stanza ed è obbligatorio per effettuare una prenotazione (vedere bookingRoomsAll)
+	- **codice_hid_ext**: descrizione estesa del codice_hid
+	- **netto**: può assumere i valori 0 oppure 1 ed è riferito al prezzo
+	- **commissioni**: indica il valore della commissione in percentuale
+	- **commissione_imp**: indica l'importo della commissione
+	- **codice_trattamento**: sigla che definisce il trattamento applicato durante il soggiorno; si può ottenere un elenco completo dei trattamenti mediante la funzione "getTratments". Questo valore è richiesto in fase di acquisto del pacchetto
+	- **codice_sistemazione**: codice che identifica la descrizione estesa della stanza; fare riferimento ai valori restituiti dalla funzione "getAccomodations" per le descrizioni estese
+	- **prezzo**: indica l'importo totale per il soggiorno nel periodo richiesto con i trattamenti riportati. Nell'importo presentato è inclusa la quota assicurazione Prenota Sicuro Plus, l'aaicurazione obbligatoria e gli oneri del volo (prefisso "prezzi_acc_")
+	- **prezzoPsPlus**: importo dell'assicurazione facoltativa (Prenota Sicuro Plus) già inclusa nel prezzo al punto sopra
+	- **disponibilità**: n° di stanze ancora disponibili presso la struttura
+	- **pax**: n° totale di persone (bambini inclusi)
+	- **chd**: n° di bambini; il n° di adulti può essere ricavato dalla formula (pax - chd)
+	- **desc_sistemazione**: descrizione aggiuntiva
 
-Descrizione campi contenuti in **rooms**:
-- **codice_hid**: sequenza di caratteri che identifica la stanza ed è obbligatorio per effettuare una prenotazione (vedere bookingRoomsAll)
-- **codice_hid_ext**: descrizione estesa del codice_hid
-- **netto**: può assumere i valori 0 oppure 1 ed è riferito al prezzo
-- **commissioni**: indica il valore della commissione in percentuale
-- **commissione_imp**: indica l'importo della commissione
-- **codice_trattamento**: sigla che definisce il trattamento applicato durante il soggiorno; si può ottenere un elenco completo dei trattamenti mediante la funzione "getTratments". Questo valore è richiesto in fase di acquisto del pacchetto
-- **codice_sistemazione**: codice che identifica la descrizione estesa della stanza; fare riferimento ai valori restituiti dalla funzione "getAccomodations" per le descrizioni estese
-- **prezzo**: indica l'importo totale per il soggiorno nel periodo richiesto con i trattamenti riportati. Nell'importo presentato è inclusa la quota assicurazione Prenota Sicuro Plus, l'aaicurazione obbligatoria e gli oneri del volo (prefisso "prezzi_acc_")
-- **prezzoPsPlus**: importo dell'assicurazione facoltativa (Prenota Sicuro Plus) già inclusa nel prezzo al punto sopra
-- **disponibilità**: n° di stanze ancora disponibili presso la struttura
-- **pax**: n° totale di persone (bambini inclusi)
-- **chd**: n° di bambini; il n° di adulti può essere ricavato dalla formula (pax - chd)
-- **desc_sistemazione**: descrizione aggiuntiva
+**NB:** nel caso in cui i posti sul volo siano disponibili solo su richiesta, il campo *dispo_volo* conterrà il valore **RQ**.
 
 **Parametri obbligatori**:
 - key_hotel
@@ -205,3 +203,78 @@ Descrizione campi contenuti in **rooms**:
 - codice_trattamento (per ogni stanza)
 
 **NOTA BENE**: si possono verificare situazioni "anomale", quando i posti sul volo sono "on request" e quindi momentaneamente non prenotabili; in tal caso il campo "dispo_volo" conterrà la dicitura "RQ" e non la reale disponibilità del volo: non è possibile acquistare questo tipo di pacchetto.
+
+
+**Esempio Request & Response Errati: codice struttura errato**
+
+**REST**
+```json
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "codice_struttura":"qwer",
+         "lang":"it",
+         "data_inizio":"2016-10-09",
+         "data_fine":"2016-10-16",
+         "aeroporto": "MXP",
+         "rooms":[  
+            {  
+               "adults":2,
+               "childs":[  
+                  3
+               ]
+            },
+            {  
+               "adults":2
+            }
+         ]
+      }
+   }
+]
+
+
+{
+  "Error": "Room typology not available"
+}
+```
+
+**SOAP**
+```xml
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<codice_struttura>001MSS82865H</codice_struttura>
+			<lang>it</lang>
+			<data_inizio>2016-10-09</data_inizio>
+			<data_fine>2016-10-16</data_fine>
+			<aeroporto>MXP</aeroporto>
+			<rooms>
+				<room>
+					<adults>2</adults>
+					<childs>3</childs>
+				</room>
+				<room>
+					<adults>2</adults>
+				</room>
+			</rooms>
+		</core>
+	</1>
+  
+
+  <checkRoomsAllRS>
+    <response>
+      { "Error": "Room typology not available" }
+    </response>
+  </checkRoomsAllRS>
+```
