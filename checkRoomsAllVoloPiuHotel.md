@@ -1,126 +1,170 @@
-#CheckRoomsAll: Volo + Hotel
+Pacchetti volo + hotel
 
-**Descrizione:** Una volta identificato il pacchetto che si vuole acquistare, è necessario verificare la reale disponibilità delle stanze e dei voli, controllando le diverse tipologie e caratteristiche delle stanze e le informazioni associate ai voli.
+**Descrizione:** Una volta identificato il pacchetto che si vuole acquistare, è necessario verificare la reale disponibilità delle stanze e dei posti aerei, controllando le diverse tipologie e caratteristiche delle stanze e le informazioni associate ai voli.
 
-**Esempio Request:** Richiesta di una stanza per 2 adulti; data inizio soggiorno 25/11/2013, data fine soggiorno 01/12/2013, presso la struttura Abo Nawas Beach Resort di Marsa Alam (codice struttura 001MLL47746H), partenza dall'aeroporto di Bologna.
+**Esempio Request:** 
 
 **REST**
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"codice_struttura": "001MML47746H",
-	"data_inizio": "2013-11-25",
-	"data_fine": "2013-12-01",
-	"rooms": [
-		{
-			"adults": 2
-		}
-	]
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "codice_struttura":"001MSS82865H",
+         "lang":"it",
+         "data_inizio":"2016-10-09",
+         "data_fine":"2016-10-16",
+         "aeroporto": "MXP",
+         "rooms":[  
+            {  
+               "adults":2,
+               "childs":[  
+                  3
+               ]
+            },
+            {  
+               "adults":2
+            }
+         ]
+      }
+   }
+]
 ```
 **SOAP**
-
-	<checkRoomsVoloPiuHotelRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<codice_struttura>001MSS72047H</codice_struttura>
-		<data_inizio>2013-11-25</data_inizio>
-		<data_fine>2013-12-01</data_fine>
-		<rooms>
-			<room>
-				<adults>2</adults>
-			</room>
-		</rooms>
-	</checkRoomsVoloPiuHotelRQ> 
+```xml
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<codice_struttura>001MSS82865H</codice_struttura>
+			<lang>it</lang>
+			<data_inizio>2016-10-09</data_inizio>
+			<data_fine>2016-10-16</data_fine>
+			<aeroporto>MXP</aeroporto>
+			<rooms>
+				<room>
+					<adults>2</adults>
+					<childs>3</childs>
+				</room>
+				<room>
+					<adults>2</adults>
+				</room>
+			</rooms>
+		</core>
+	</1>
+```
 
 **Input:**
 - **username**
 - **password**
-- **codice_struttura:** identificativo della struttura presso la quale il cliente vuole soggiornare; **obbligatorio**; ogni struttura restituita dalla funzione "getCacheDataAll" ha associato questo valore
-- **data_inizio/fine:** data di inizio/fine soggiorno richiesta; formato YYY-MM-DD (2012-07-10)
-- **rooms:** **obbligatorio**; identico al parametro rooms della funzione "getCacheDataAll"
-- **aeroporto:** **obbligatorio**; codice IATA dell'aeroport di partenza
-- **lang:** inidica la lingua in cui si vuole ricevere i risultati
+- **codice_struttura**: id della struttura della quale si vuole verificare l'effettiva disponibilità (codice ottenuto dalla funzione "getCacheData")
+- **data_inizio**: formato YYYY-MM-DD (2012-07-10)
+- **data_fine**: formato YYYY-MM-DD (2012-07-10)
+- **rooms:** array di oggetti di tipo *room* (max 4 camere per chiamata). Ogni *room* contiene il numero di adulti (**adults**) e le età degli eventuali bambini (**childs**).
+- **lang**
+
 
 **Esempio Response:**
 
 **REST**
 ```json
 {
-	"info": {
-		"key_hotel": "MML47746",
-		"flights": {
-			"apt_partenza": "BLQ",
-			"apt_destino": "RMF",
-			"volo_andata_data_partenza": "2013-11-25",
-			"volo_andata_ora_partenza": "19:10",
-			"volo_andata_ora_arrivo": "23:30",
-			"volo_andata_data_arrivo": "2013-12-01",
-			"volo_andata_sigla": "JN",
-			"volo_andata_numero": "2625",
-			"volo_ritorno_data_partenza": "2013-11-25",
-			"volo_ritorno_ora_partenza": "13:20",
-			"volo_ritorno_ora_arrivo": "17:50",
-			"volo_ritorno_data_arrivo": "2013-12-01",
-			"volo_ritorno_sigla": "JN",
-			"volo_ritorno_numero": "2626",
-			"prezzi_acc_adulti": "",
-			"prezzi_acc_child": "",
-			"prezzi_acc_infant": "138.90",
-			"prezzi_acc_file": "",
-			"key_volo_andata": "000247340",
-			"key_volo_ritorno": "000247373",
-			"scali1": "",
-			"scali2": "",
-			"classe_volo_1": "Y",
-			"dispo_volo": "20"
-		}
-	},
-	"rooms": {
-		"1": [
-			{
-				"codice_hid": "DB",
-				"codice_hid_ext": "Camera doppia",
-				"netto": "0",
-				"commissione": "15.00",
-				"codice_trattamento": "AI",
-				"codice_sistemazione": "DB",
-				"prezzo": "1279.30",
-				"prezzoPsPlus": "49.40",
-				"commissione_imp": "130.50",
-				"disponibilita": "5",
-				"pax": "2",
-				"chd": "0",
-				"desc_sistemazione": "Camera doppia"
-			},
-			{
-				"codice_hid": "DB",
-				"codice_hid_ext": "Camera doppia",
-				"netto": "0",
-				"commissione": "15.00",
-				"codice_trattamento": "HAI",
-				"codice_sistemazione": "DB",
-				"prezzo": "1335.30",
-				"prezzoPsPlus": "49.40",
-				"commissione_imp": "138.90",
-				"disponibilita": "5",
-				"pax": "2",
-				"chd": "0",
-				"desc_sistemazione": "Camera doppia"	
-			}
-		]
-	}
+  "info": {
+    "key_hotel": "MSS82865",
+    "flights": {
+      "apt_partenza": "MXP",
+      "apt_destino": "SSH",
+      "volo_andata_data_partenza": "2016-10-09",
+      "volo_andata_ora_partenza": "21:05",
+      "volo_andata_data_arrivo": "2016-10-09",
+      "volo_andata_ora_arrivo": "2:10",
+      "volo_andata_sigla": "IG",
+      "volo_andata_numero": "7804",
+      "key_volo_andata": "000627975",
+      "classe_volo_1": "Y",
+      "dispo_volo": "20",
+      "volo_ritorno_data_partenza": "2016-10-17",
+      "volo_ritorno_ora_partenza": "0:30",
+      "volo_ritorno_data_arrivo": "2016-10-17",
+      "volo_ritorno_ora_arrivo": "4:05",
+      "volo_ritorno_sigla": "IG",
+      "volo_ritorno_numero": "7805",
+      "key_volo_ritorno": "000628377",
+      "prezzi_acc_adulti": "112,51",
+      "prezzi_acc_child": "103,69",
+      "prezzi_acc_infant": "0,00",
+      "prezzi_acc_file": "0,00",
+      "scali1": "",
+      "scali2": ""
+    }
+  },
+  "rooms": {
+    "1": [
+      {
+        "codice_hid": "C3 VA4",
+        "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle",
+        "netto": "0",
+        "commissione": "13.00",
+        "codice_trattamento": "AI",
+        "codice_sistemazione": "C3 VA4",
+        "prezzo": "1871.61",
+        "prezzoPsPlus": "78.90",
+        "commissione_imp": "145.86",
+        "disponibilita": "5",
+        "pax": "3",
+        "chd": "1",
+        "ad_valutari": "0.00",
+        "ad_carburante": "0.00",
+        "carbon_tax": "0.00",
+        "prenota_sicuro": "342.00",
+        "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle",
+        "quotaBase": "1122.00",
+        "importoCommissionabile": "1122.00"
+      },
+      {
+        "codice_hid": "C3 VA4",
+        "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle",
+        "netto": "0",
+        "commissione": "13.00",
+        "codice_trattamento": "HAI",
+        "codice_sistemazione": "C3 VA4",
+        "prezzo": "1997.61",
+        "prezzoPsPlus": "78.90",
+        "commissione_imp": "162.24",
+        "disponibilita": "5",
+        "pax": "3",
+        "chd": "1",
+        "ad_valutari": "0.00",
+        "ad_carburante": "0.00",
+        "carbon_tax": "0.00",
+        "prenota_sicuro": "342.00",
+        "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle",
+        "quotaBase": "1248.00",
+        "importoCommissionabile": "1248.00"
+      }
+    ],
+    ...
+  }
 }
 ```
 
 **SOAP**
-
+```xml
 	<checkRoomsVoloPiuHotelRS>
 		<response>
-			{ "info": { "key_hotel": "MML47746", "flights": { "apt_partenza": "BLQ", "apt_destino": "RMF", "volo_andata_data_partenza": "2013-11-25", "volo_andata_ora_partenza": "19:10", "volo_andata_ora_arrivo": "23:30", "volo_andata_data_arrivo": "2013-12-01", "volo_andata_sigla": "JN", "volo_andata_numero": "2625", "volo_ritorno_data_partenza": "2013-11-25", "volo_ritorno_ora_partenza": "13:20", "volo_ritorno_ora_arrivo": "17:50", "volo_ritorno_data_arrivo": "2013-12-01", "volo_ritorno_sigla": "JN", "volo_ritorno_numero": "2626", "prezzi_acc_adulti": "", "prezzi_acc_child": "", "prezzi_acc_infant": "138.90", "prezzi_acc_file": "", "key_volo_andata": "000247340", "key_volo_ritorno": "000247373", "scali1": "", "scali2": "", "classe_volo_1": "Y", "dispo_volo": "20" } }, "rooms": { "1": [ { "codice_hid": "DB", "codice_hid_ext": "Camera doppia", "netto": "0", "commissione": "15.00", "codice_trattamento": "AI", "codice_sistemazione": "DB", "prezzo": "1279.30", "prezzoPsPlus": "49.40", "commissione_imp": "130.50", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia" }, { "codice_hid": "DB", "codice_hid_ext": "Camera doppia", "netto": "0", "commissione": "15.00", "codice_trattamento": "HAI", "codice_sistemazione": "DB", "prezzo": "1335.30", "prezzoPsPlus": "49.40", "commissione_imp": "138.90", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia" } ] } }
+			{ "info": { "key_hotel": "MSS82865", "flights": { "apt_partenza": "MXP", "apt_destino": "SSH", "volo_andata_data_partenza": "2016-10-09", "volo_andata_ora_partenza": "21:05", "volo_andata_data_arrivo": "2016-10-09", "volo_andata_ora_arrivo": "2:10", "volo_andata_sigla": "IG", "volo_andata_numero": "7804", "key_volo_andata": "000627975", "classe_volo_1": "Y", "dispo_volo": "20", "volo_ritorno_data_partenza": "2016-10-17", "volo_ritorno_ora_partenza": "0:30", "volo_ritorno_data_arrivo": "2016-10-17", "volo_ritorno_ora_arrivo": "4:05", "volo_ritorno_sigla": "IG", "volo_ritorno_numero": "7805", "key_volo_ritorno": "000628377", "prezzi_acc_adulti": "112,51", "prezzi_acc_child": "103,69", "prezzi_acc_infant": "0,00", "prezzi_acc_file": "0,00", "scali1": "", "scali2": "" } }, "rooms": { "1": [ { "codice_hid": "C3 VA4", "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle", "netto": "0", "commissione": "13.00", "codice_trattamento": "AI", "codice_sistemazione": "C3 VA4", "prezzo": "1871.61", "prezzoPsPlus": "78.90", "commissione_imp": "145.86", "disponibilita": "5", "pax": "3", "chd": "1", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "342.00", "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle", "quotaBase": "1122.00", "importoCommissionabile": "1122.00" }, { "codice_hid": "C3 VA4", "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle", "netto": "0", "commissione": "13.00", "codice_trattamento": "HAI", "codice_sistemazione": "C3 VA4", "prezzo": "1997.61", "prezzoPsPlus": "78.90", "commissione_imp": "162.24", "disponibilita": "5", "pax": "3", "chd": "1", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "342.00", "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle", "quotaBase": "1248.00", "importoCommissionabile": "1248.00" } ], ... } }
 		</response>
 	</checkRoomsVoloPiuHotelRS>
+```
 
 Per questa struttura la risposta mostra una sola tipologia di stanza. Ci possono essere strutture che offrono diverse tipologie di stanze: doppia standard (come questo caso), doppia superior, doppia vista mare, ecc.
 
