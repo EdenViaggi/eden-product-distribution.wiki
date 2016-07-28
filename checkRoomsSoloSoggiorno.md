@@ -225,9 +225,9 @@ usata per verificare la reale disponibilità delle stanze, mostrando le diverse 
 		</core>
 	</1>
 
-  <getCacheDataDepRS>
+  <checkRoomsSoloSoggiornoRS>
     <response>
       { "info": { "key_hotel": "MSS81365" }, "rooms": { "1": [], "2": [] } }
     </response>
-  </getCacheDataDepRS>
+  </checkRoomsSoloSoggiornoRS>
 ```
