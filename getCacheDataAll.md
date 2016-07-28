@@ -27,9 +27,6 @@ In base ai parametri richiesti è possibile interrogare la base dati di Eden Via
                    1,
                    2
                 ]
-            },
-            {
-                "adults": 3
             }
          ],
          "aeroporto": "MXP",
@@ -245,7 +242,7 @@ In base ai parametri richiesti è possibile interrogare la base dati di Eden Via
   </0>
   <1>
     <core>
-      <codice_localita>655</codice_localita>
+      <codice_localita>65</codice_localita>
       <data_inizio>2016-10-02</data_inizio>
       <data_fine>2016-10-09</data_fine>
       <rooms>
@@ -268,4 +265,10 @@ In base ai parametri richiesti è possibile interrogare la base dati di Eden Via
       <lang>it</lang>
     </core>
   </1>
+
+  <getCacheDataAllRS>
+    <response>
+      { "error": "No structures found" }
+    </response>
+  </getCacheDataAllRS>
 ```

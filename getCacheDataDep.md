@@ -163,7 +163,7 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
   - **ad_carburante:** adeguamento carburante
   - **carbon_tax:** importo relativo alla *carbon tax*
 
-  **Esempio Request & Response Errati: codice_località errato**
+**Esempio Request & Response Errati: codice_località errato**
 
 **REST**
 ```json
