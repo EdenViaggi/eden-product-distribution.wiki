@@ -9,8 +9,8 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
 [  
    {  
       "auth":{  
-         "username":"24515",
-         "password":"P4T26O"
+         "username":"46062",
+         "password":"GZGSUO"
       }
    },
    {  
@@ -22,7 +22,14 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
          "data_fine":"2016-10-09",
          "rooms":[  
             {  
-               "adults":2
+               "adults":2,
+               "childs": [
+                   1,
+                   2
+                ]
+            },
+            {
+                "adults": 3
             }
          ],
          "aeroporto": "MXP",
@@ -36,8 +43,8 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
 ```xml
   <0>
     <auth>
-      <username>24515</username>
-      <password>P4T26O</password>
+      <username>46062</username>
+      <password>GZGSUO</password>
     </auth>
   </0>
   <1>
@@ -48,6 +55,17 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
       <rooms>
         <room>
           <adults>2</adults>
+          <childs>
+            <child>
+              1
+            </child>
+            <child>
+              2
+            </child>
+          </childs>
+        </room>
+        <room>
+          <adults>3</adults>
         </room>
       </rooms>
       <aeroporto>MXP</aeroporto>
@@ -73,9 +91,9 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
   "0": [
     {
       "info": {
-        "codice_struttura": "001SHV58172H",
-        "model": "Eden Village Premium",
-        "denominazione": "Tamra Beach",
+        "codice_struttura": "001MSS72352H",
+        "model": "",
+        "denominazione": "Helnan Marina Sharm Hotel",
         "localita": "SHARM EL SHEIKH",
         "regione": "Sharm El Sheikh",
         "nazione": "EGITTO",
@@ -84,41 +102,56 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
         "prezzi_acc_child": "103.69",
         "apt_partenza": "MXP",
         "apt_destino": "SSH",
-        "volo_andata_data_partenza": "2016-10-06",
-        "volo_andata_ora_partenza": "9:00",
-        "volo_andata_ora_arrivo": "14:05",
-        "volo_andata_data_arrivo": "2016-10-06",
+        "volo_andata_data_partenza": "2016-10-09",
+        "volo_andata_ora_partenza": "21:05",
+        "volo_andata_ora_arrivo": "2:10",
+        "volo_andata_data_arrivo": "2016-10-10",
         "volo_andata_sigla": "IG",
         "volo_andata_numero": "7804",
-        "volo_ritorno_data_partenza": "2016-10-13",
-        "volo_ritorno_ora_partenza": "14:50",
-        "volo_ritorno_data_arrivo": "2016-10-13",
-        "volo_ritorno_ora_arrivo": "18:10",
+        "volo_ritorno_data_partenza": "2016-10-17",
+        "volo_ritorno_ora_partenza": "0:30",
+        "volo_ritorno_data_arrivo": "2016-10-17",
+        "volo_ritorno_ora_arrivo": "4:05",
         "volo_ritorno_sigla": "IG",
         "volo_ritorno_numero": "7805",
-        "key_volo_andata": "642905",
-        "key_volo_ritorno": "642932",
+        "key_volo_andata": "627975",
+        "key_volo_ritorno": "628377",
         "scali1": "",
         "scali2": "",
         "classe_volo_1": "Y",
-        "data_inizio": "2016-10-06",
-        "data_fine": "2016-10-13",
-        "linea": "E"
+        "data_inizio": "2016-10-09",
+        "data_fine": "2016-10-16",
+        "linea": "M"
       }
     },
     {
       "rooms": [
         {
-          "cod_trattamento": "HAI",
-          "cd_sistemazione": "DB ELI",
-          "pax": "2",
+          "cod_trattamento": "AI ",
+          "cd_sistemazione": "C3 LUX",
+          "pax": "3",
+          "chd": "1",
+          "best_price": "1501.0",
+          "totalePratica": "2494.6",
+          "importoCommissionabile": "1501.0",
+          "importoCommissioni": "45.03",
+          "prenotaSicuro": "456.0",
+          "prenotaSicuroPlus": "105.2",
+          "ad_valutari": "0.0",
+          "ad_carburante": "0.0",
+          "carbon_tax": "0.0"
+        },
+        {
+          "cod_trattamento": "AI ",
+          "cd_sistemazione": "C3 LUX",
+          "pax": "3",
           "chd": "0",
-          "best_price": "834.0",
-          "totalePratica": "1339.62",
-          "importoCommissionabile": "834.0",
-          "importoCommissioni": "25.02",
-          "prenotaSicuro": "228.0",
-          "prenotaSicuroPlus": "52.6",
+          "best_price": "1655.0",
+          "totalePratica": "2413.43",
+          "importoCommissionabile": "1655.0",
+          "importoCommissioni": "49.65",
+          "prenotaSicuro": "342.0",
+          "prenotaSicuroPlus": "78.9",
           "ad_valutari": "0.0",
           "ad_carburante": "0.0",
           "carbon_tax": "0.0"
@@ -134,7 +167,7 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
 ```xml
   <getCacheDataRS>
     <response>
-      { "0": [ { "info": { "codice_struttura": "001SHV58172H", "model": "Eden Village Premium", "denominazione": "Tamra Beach", "localita": "SHARM EL SHEIKH", "regione": "Sharm El Sheikh", "nazione": "EGITTO", "numero_notti": "7", "prezzi_acc_adulti": "112.51", "prezzi_acc_child": "103.69", "apt_partenza": "MXP", "apt_destino": "SSH", "volo_andata_data_partenza": "2016-10-06", "volo_andata_ora_partenza": "9:00", "volo_andata_ora_arrivo": "14:05", "volo_andata_data_arrivo": "2016-10-06", "volo_andata_sigla": "IG", "volo_andata_numero": "7804", "volo_ritorno_data_partenza": "2016-10-13", "volo_ritorno_ora_partenza": "14:50", "volo_ritorno_data_arrivo": "2016-10-13", "volo_ritorno_ora_arrivo": "18:10", "volo_ritorno_sigla": "IG", "volo_ritorno_numero": "7805", "key_volo_andata": "642905", "key_volo_ritorno": "642932", "scali1": "", "scali2": "", "classe_volo_1": "Y", "data_inizio": "2016-10-06", "data_fine": "2016-10-13", "linea": "E" } }, { "rooms": [ { "cod_trattamento": "HAI", "cd_sistemazione": "DB ELI", "pax": "2", "chd": "0", "best_price": "834.0", "totalePratica": "1339.62", "importoCommissionabile": "834.0", "importoCommissioni": "25.02", "prenotaSicuro": "228.0", "prenotaSicuroPlus": "52.6", "ad_valutari": "0.0", "ad_carburante": "0.0", "carbon_tax": "0.0" } ] } ], ... }
+      { "0": [ { "info": { "codice_struttura": "001MSS72352H", "model": "", "denominazione": "Helnan Marina Sharm Hotel", "localita": "SHARM EL SHEIKH", "regione": "Sharm El Sheikh", "nazione": "EGITTO", "numero_notti": "7", "prezzi_acc_adulti": "112.51", "prezzi_acc_child": "103.69", "apt_partenza": "MXP", "apt_destino": "SSH", "volo_andata_data_partenza": "2016-10-09", "volo_andata_ora_partenza": "21:05", "volo_andata_ora_arrivo": "2:10", "volo_andata_data_arrivo": "2016-10-10", "volo_andata_sigla": "IG", "volo_andata_numero": "7804", "volo_ritorno_data_partenza": "2016-10-17", "volo_ritorno_ora_partenza": "0:30", "volo_ritorno_data_arrivo": "2016-10-17", "volo_ritorno_ora_arrivo": "4:05", "volo_ritorno_sigla": "IG", "volo_ritorno_numero": "7805", "key_volo_andata": "627975", "key_volo_ritorno": "628377", "scali1": "", "scali2": "", "classe_volo_1": "Y", "data_inizio": "2016-10-09", "data_fine": "2016-10-16", "linea": "M" } }, { "rooms": [ { "cod_trattamento": "AI ", "cd_sistemazione": "C3 LUX", "pax": "3", "chd": "1", "best_price": "1501.0", "totalePratica": "2494.6", "importoCommissionabile": "1501.0", "importoCommissioni": "45.03", "prenotaSicuro": "456.0", "prenotaSicuroPlus": "105.2", "ad_valutari": "0.0", "ad_carburante": "0.0", "carbon_tax": "0.0" }, { "cod_trattamento": "AI ", "cd_sistemazione": "C3 LUX", "pax": "3", "chd": "0", "best_price": "1655.0", "totalePratica": "2413.43", "importoCommissionabile": "1655.0", "importoCommissioni": "49.65", "prenotaSicuro": "342.0", "prenotaSicuroPlus": "78.9", "ad_valutari": "0.0", "ad_carburante": "0.0", "carbon_tax": "0.0" } ] } ], ... }
     </response>
   </getCacheDataRS>
 ```
@@ -202,18 +235,29 @@ Permette di richiedere tutte le partenze dei pacchetti (7-14) data una località
 ```xml
   <0>
     <auth>
-      <username>24515</username>
-      <password>P4T26O</password>
+      <username>46062</username>
+      <password>GZGSUO</password>
     </auth>
   </0>
   <1>
     <core>
-      <codice_localita>655</codice_localita>
+      <codice_localita>65</codice_localita>
       <data_inizio>2016-10-02</data_inizio>
       <data_fine>2016-10-09</data_fine>
       <rooms>
         <room>
           <adults>2</adults>
+          <childs>
+            <child>
+              1
+            </child>
+            <child>
+              2
+            </child>
+          </childs>
+        </room>
+        <room>
+          <adults>3</adults>
         </room>
       </rooms>
       <aeroporto>MXP</aeroporto>
