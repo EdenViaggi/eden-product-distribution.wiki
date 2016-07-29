@@ -1,62 +1,157 @@
-#getVideo - Video Strutture
+**Descrizione:**
 
-**Descrizione:** Restituisce i video relativi alle strutture di Eden Viaggi: viene restituito l'elenco dei link video (e una serie di informazioni aggiuntive) relativi alle strutture.
+Restituisce i video relativi alle strutture di Eden Viaggi: viene restituito l'elenco dei link video (e una serie di informazioni aggiuntive) relativi alle strutture.
 
 **Esempio Request:** 
 
-**REST** 
+**REST**
+
+**(ricerca per tutte le strutture)** 
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"ids": "55077,80026"
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{
+         "lang":"it"
+      }
+   }
+]
+```
+
+**(ricerca per 2 singole strutture)**
+```json
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "lang":"it",
+         "ids": [
+         	"72209",
+         	"58438"
+         ]
+      }
+   }
+]
 ```
 
 **SOAP**
 
-	<getVideoRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<ids>55077,80026</ids>
-	</getVideoRQ>
+**(ricerca per tutte le strutture)**
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+		</core>
+	</1>
+```
+
+**(ricerca per 2 singole strutture)**
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+			<ids>
+				<id>72209</id>
+				<id>58438</id>
+			</ids>
+		</core>
+	</1>
+```
 
 **Input:**:
-- **username/password:** username e password assegnati
-- **ids:** facoltativo; se NON presente, la procedura restituisce l'elenco dei link alle immagini di tutte le strutture. Se PRESENTE, deve essere una stringa dai valori (separati da virgola) corrispondenti agli ID delle strutture di Eden Viaggi
+- **auth:**
+	- **username/password:** username e password assegnati
+- **core:**
+	- **ids:** facoltativo; se NON presente, la procedura restituisce un elenco di link alle descrizioni di tutte le strutture. Se presente, DEVE essere un stringa contenente gli id (separati da virgola) delle strutture di Eden Viaggi (campo id) ottenuti dalla chiamata a getHotels vista precedentemente
+	- **lang:** facoltativo; lingua in cui si vogliono prelevare le informazioni
+
 
 **Esempio Response:** 
 
-**REST (ricerca per due strutture)** 
+**REST**
+
+**(ricerca per tutte le strutture)** 
 ```json
 [
-	{
-		"id":"55077",
-		"titolo":"Hotel Playa Esmeralda - Costa Calma, Spagna",
-		"descrizione":"L'Hotel Playa Esmeralda si trova in Costa Calma all'inizio della spiaggia di Sotavento...",
-		"durata":"76",
-		"link":"http://www.youtube.com/watch?v=wJwyyXHzeN8",
-		"thumb":"http://i1.ytimg.com/vi/wJwyyXHzeN8/hqdefault.jpg"
-	},
-	{
-		"id":"80026",
-		"titolo":"Hotel Marianna - Mykonos Town, Grecia",
-		"descrizione":"La struttura Hotel Marianna si trova a Mykonos Town, Isola di Mykonos, Isole Cicladi, Grecia...",
-		"durata":"89",
-		"link":"http://www.youtube.com/watch?v=ZyFF28B985E",
-		"thumb":"http://i1.ytimg.com/vi/ZyFF28B985E/hqdefault.jpg
-	}
+  {
+    "id": "82401",
+    "titolo": "Villa Ekati, Santorini - Grecia",
+    "descrizione": "",
+    "durata": "",
+    "link": "http://www.youtube.com/watch?v=PSPoBDSq8KI",
+    "thumb": "http://i1.ytimg.com/vi/PSPoBDSq8KI/hqdefault.jpg"
+  },
+  {
+    "id": "83172",
+    "titolo": "Hotel Los Olivos, Tenerife - Spagna",
+    "descrizione": "",
+    "durata": "",
+    "link": "http://www.youtube.com/watch?v=MPLT0t4l-C0",
+    "thumb": "http://i1.ytimg.com/vi/MPLT0t4l-C0/hqdefault.jpg"
+  },
+  ...
 ]
 ```
 
-**SOAP (ricerca per due strutture)**
+**(ricerca per 2 singole strutture)**
+```json
+[
+  {
+    "id": "72209",
+    "titolo": "Peters Studios, Mykonos - Grecia",
+    "descrizione": "",
+    "durata": "",
+    "link": "http://www.youtube.com/watch?v=ItUNYigZAj0",
+    "thumb": "http://i1.ytimg.com/vi/ItUNYigZAj0/hqdefault.jpg"
+  }
+]
+```
 
+**SOAP**
+
+**(ricerca per tutte le strutture)**
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getVideoRS>
 		<response>
-			[ { "id":"55077", "titolo":"Hotel Playa Esmeralda - Costa Calma, Spagna", "descrizione":"L'Hotel Playa Esmeralda si trova in Costa Calma all'inizio della spiaggia di Sotavento...", "durata":"76", "link":"http://www.youtube.com/watch?v=wJwyyXHzeN8", "thumb":"http://i1.ytimg.com/vi/wJwyyXHzeN8/hqdefault.jpg" }, { "id":"80026", "titolo":"Hotel Marianna - Mykonos Town, Grecia", "descrizione":"La struttura Hotel Marianna si trova a Mykonos Town, Isola di Mykonos, Isole Cicladi, Grecia...", "durata":"89", "link":"http://www.youtube.com/watch?v=ZyFF28B985E", "thumb":"http://i1.ytimg.com/vi/ZyFF28B985E/hqdefault.jpg } ]
+			[ { "id": "82401", "titolo": "Villa Ekati, Santorini - Grecia", "descrizione": "", "durata": "", "link": "http://www.youtube.com/watch?v=PSPoBDSq8KI", "thumb": "http://i1.ytimg.com/vi/PSPoBDSq8KI/hqdefault.jpg" }, { "id": "83172", "titolo": "Hotel Los Olivos, Tenerife - Spagna", "descrizione": "", "durata": "", "link": "http://www.youtube.com/watch?v=MPLT0t4l-C0", "thumb": "http://i1.ytimg.com/vi/MPLT0t4l-C0/hqdefault.jpg" }, ... ]
 		</response>
 	</getVideoRS>
+```
+
+**(ricerca per 2 singole strutture)**
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+	<getVideoRS>
+		<response>
+			[ { "id": "72209", "titolo": "Peters Studios, Mykonos - Grecia", "descrizione": "", "durata": "", "link": "http://www.youtube.com/watch?v=ItUNYigZAj0", "thumb": "http://i1.ytimg.com/vi/ItUNYigZAj0/hqdefault.jpg" } ]
+		</response>
+	</getVideoRS>
+```
 
 **Output:**
 - **id**: identificativo della struttura
