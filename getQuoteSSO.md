@@ -52,3 +52,17 @@ Con la versione 1.3 sono stati aggiunti due parametri facoltativi relativi ai co
 ```xml
 
 ```
+
+**Output:**
+- **status:** esito della richiesta
+- **idSessione e numPreventivo:** valori necessari per concludere l'acquisto di un preventivo mediante la funzione *buyQuoteSSO*
+- **totale_preventivo** importo totale
+- **righe_preventivo:** array di oggetti *riga_preventivo*:
+	- **tipo:** definisce il contenuto
+	- **quantita:**
+	- **importo**
+	- **segno:** il segno dell'importo  + oppure -; se vengono sommati gli importi contenuti nei vari oggetti *riga_preventivo*, rispettando il *segno*, si otterrà l'importo contenuto in **totale_preventivo**
+	- **descrizione**
+	- *con la versione 1.3 è stato aggiunto il blocco tipo **Transfer** contenente tutte le informazioni e i costi relativi al transfert. L'importo è da intendersi come totale, diversamente da quanto indicato nella funzione di ricerca transferts (getTransfert), dover l'importo è *a persona*.*
+- **netto:** 0 oppure 1 ed è riferito al *prezzo*
+- **commissioni:** indica il valore della cmmissione in euro
