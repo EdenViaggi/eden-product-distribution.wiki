@@ -1,54 +1,84 @@
-#getTratments - Trattamenti
+**Descrizione:**
 
-**Descrizione:** Permette di ottenere tutte le tipologie di trattamento.
+Permette di ottenere tutte le tipologie di trattamento.
 
 **Esempio Request:** 
 
-**REST** 
+**REST**
+
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"lang": "it"
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{
+         "lang":"it"
+      }
+   }
+]
 ```
 
 **SOAP**
 
-	<getVideoRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<lang>it</lang>
-	</getVideoRQ>
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+		</core>
+	</1>
+```
 
 **Input:**:
-- username/password: username e password assegnati
-- lang: facoltativo; lingua in cui si vogliono prelevare le informazioni
+- **auth:**
+	- **username/password:** username e password assegnati
+- **core:**
+	- **lang:** facoltativo; lingua in cui si vogliono prelevare le informazioni
 
 
 **Esempio Response:** 
 
-**REST** 
+**REST**
+
 ```json
 {
-	"0": {
-		"id": "BB ",
-		"txt": "PERNOTTAMENTO E 1a COLAZ."
-	},
-	"1": {
-		"id": "PE ",
-		"txt": "SOLO PERNOTTAMENTO"
-	},
-	....,
-	"lang": "it"
+  "0": {
+    "id": "AI ",
+    "txt": "ALL INCLUSIVE"
+  },
+  "1": {
+    "id": "BB ",
+    "txt": "PERNOTTAMENTO E 1a COLAZ."
+  },
+  "2": {
+    "id": "HB ",
+    "txt": "MEZZA PENSIONE"
+  },
+  "3": {
+    "id": "FB ",
+    "txt": "PENSIONE COMPLETA"
+  },
+  ...
 }
 ```
 
 **SOAP**
 
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
-	<getTreatmentsRS>
+	<getVideoRS>
 		<response>
-			{ "0": { "id": "BB ", "txt": "PERNOTTAMENTO E 1a COLAZ." }, "1": { "id": "PE ", "txt": "SOLO PERNOTTAMENTO" }, ...., "lang": "it" }
+			{ "0": { "id": "AI ", "txt": "ALL INCLUSIVE" }, "1": { "id": "BB ", "txt": "PERNOTTAMENTO E 1a COLAZ." }, "2": { "id": "HB ", "txt": "MEZZA PENSIONE" }, "3": { "id": "FB ", "txt": "PENSIONE COMPLETA" }, ... }
 		</response>
-	</getTreatmentsRS>
+	</getVideoRS>
+```
