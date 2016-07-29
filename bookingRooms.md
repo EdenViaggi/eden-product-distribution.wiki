@@ -107,8 +107,6 @@ La prenotazione di un soggiorno avviene con la chiamata alla funzione "bookingRo
 			<keyTransfertR>1130715ASSHHSSMMTB01000000001000000000</keyTransfertR>
 		</core>
 	</1>
-	
-
 ```
 	
 **Input:**

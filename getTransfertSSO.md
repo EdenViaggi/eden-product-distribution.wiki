@@ -6,26 +6,13 @@ La funzione restituisce l'elenco dei transfert data una struttura alberghiera, u
 
 **REST** 
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"key_hotel": "71838",
-	"data_inizio": "2013-09-21",
-	"data_fine": "2013-09-26",
-	"apt": "OLB"
-}
+
 ```
 
 **SOAP**
+```xml
 
-	<getTransfertRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<key_hotel>71838</key_hotel>
-		<data_inizio>2013-12-11</data_inizio>
-		<data_fine>2013-12-25</data_fine>
-		<apt>OLDB</apt>
-	</getTransfertRQ> 
+```
 
 **Input:**
 - **adv:** codice agenzia
@@ -41,12 +28,12 @@ La funzione restituisce l'elenco dei transfert data una struttura alberghiera, u
 
 **Esempio Response:**
 
-**REST (esito positivo)**
+**REST**
 ```json
 
 ```
 
-**SOAP (esito positivo)**
+**SOAP**
 ```xml
 
 ```
