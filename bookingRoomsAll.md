@@ -1,112 +1,99 @@
-#bookingRoomsAll
+**Descrizione:**
 
-**Descrizione:** Questa funzione serve ad effettuare l'acuisto di un pacchetto: in caso di prenotazione valida
+Questa funzione serve ad effettuare l'acuisto di un pacchetto volo più soggiorno: in caso di prenotazione valida
 
 **Esempio Request:** 
 
 **REST** 
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"data_inizio": "2013-12-11",
-	"data_fine": "2013-12-25",
-	"key_hotel": "MAI78706",
-	"rooms": [
-		{
-			"codice_hid": "DB",
-			"codice_trattamento": "AI",
-			"persons": [
-				{
-					"title": "Mr",
-					"name": "Test1",
-					"surname": "TestSurname",
-					"born": "1976-08-26",
-					"phone": "",
-					"cf": ""
-				},
-				{
-					"title": "Ms",
-					"name": "Test2",
-					"surname": "Test2Surname",
-					"born": "1974-08-26",
-					"phone": "",
-					"cf": ""
-				}
-			]
-		},
-		{
-			"codice_hid": "AI",
-			"codice_trattamento": "C3",
-			"persons": [
-				{
-					"title": "Mr",
-					"name": "Test1",
-					"surname": "TestSurname",
-					"born": "1976-08-26",
-					"phone": "",
-					"cf": ""
-				}
-			]
-		}
-	],
-	"psplus": true,
-	"key_volo_andata": "000247340",
-	"classe_volo_1": "Y",
-	"key_volo_ritorno": "000247373"
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "data_inizio":"2016-10-09",
+         "data_fine":"2016-10-16",
+         "key_hotel":"MSS82865",
+         "rooms":[  
+            {  
+               "codice_hid":"DB VA4",
+               "codice_trattamento":"HAI",
+               "persons":[  
+                  {  
+                     "title":"Sig.",
+                     "name":"prova",
+                     "surname":"prova",
+                     "born":"1975-01-06",
+                     "phone":"+383382742333",
+                     "cf":""
+                  },
+                  {
+                    "title": "Sig.ra",
+                    "name": "prova",
+                    "surname": "prova",
+                    "born": "1976-08-26",
+                    "phone": "",
+                    "cf": ""
+                  }
+               ]
+            }
+         ],
+         "psplus":true,
+         "key_volo_andata": "000627975",
+         "classe_volo_1": "Y",
+         "key_volo_ritorno": "000628377"
+      }
+   }
+]
 ```
 
 **SOAP** 
-
-	<bookingRoomsRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<data_inizio>2013-12-11</data_inizio>
-		<data_fine>2013-12-25</data_fine>
-		<rooms>
-			<room>
-				<codice_hid>DB</codice_hid>
-				<codice_trattamento>AI</codice_trattamento>
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<data_inizio>2016-10-09</data_inizio>
+			<data_fine>2016-10-16</data_fine>
+			<key_hotel>MSS82865</key_hotel>
+			<rooms>
+				<codice_hid>DB VA4</codice_hid>
+				<codice_trattamento>HAI</codice_trattamento>
 				<persons>
 					<person>
-						<title>Mr</title>
-						<name>Test1</name>
-						<surname>TestSurname</surname>
-						<born>1976-08-26</born>
-						<phone></phone>
+						<title>Sig.</title>
+						<name>prova</name>
+						<surname>prova</surname>
+						<born>1975-01-06</born>
+						<phone>+383382742333</phone>
 						<cf></cf>
 					</person>
 					<person>
-						<title>Ms</title>
-						<name>Test2</name>
-						<surname>Test2Surname</surname>
-						<born>1974-08-26</born>
-						<phone></phone>
-						<cf></cf>
-					</person>
-				</persons>
-			</room>
-			<room>
-				<codice_hid>AI</codice_hid>
-				<codice_trattamento>C3</codice_trattamento>
-				<persons>
-					<person>
-						<title>Mr</title>
-						<name>Test1</name>
-						<surname>TestSurname</surname>
+						<title>Sig.ra</title>
+						<name>prova</name>
+						<surname>prova</surname>
 						<born>1976-08-26</born>
 						<phone></phone>
 						<cf></cf>
 					</person>
 				</persons>
-			</room>
-		</rooms>
-		<psplus>true</psplus>
-		<key_volo_andata>000247340</key_volo_andata>
-		<classe_volo_1>Y</classe_volo_1>
-		<key_volo_ritorno>000247373</key_volo_ritorno>
-	</bookingRoomsRQ> 
+			</rooms>
+			<psplus>true</psplus>
+			<key_volo_andata>000627975</key_volo_andata>
+			<classe_volo_1>Y</classe_volo_1>
+			<key_volo_ritorno>000628377</key_volo_ritorno>
+		</core>
+	</1>
+```
 
 **Input:**
 - **username/password:** username e password assegnati
@@ -132,54 +119,38 @@
 **REST (esito positivo)**
 ```json
 {
-	"status": "OK",
-	"cod_pratica": "1374956",
-	"prezzo": "1.295,42",
-	"prezzoPsPlus": 0,
-	"commissioni": "42.45",
-	"netto": 1,
-	"andataCodVolo": "JN 2625 Y 19:10 23:30",
-	"andataAerPartenza": "BLQ",
-	"andataAerArrivo": "RMF",
-	"andataCodOperatore": "JN",
-	"andataClasseVolo": "Y",
-	"andataDataPartenza": "2013-11-25 19:10",
-	"andataDataArrivo": "2013-11-01 23:30",
-	"ritornoCodVolo": "JN 2626 Y 13:20 17:50",
-	"ritornoAerPartenza": "RMF",
-	"ritornoAerArrivo": "BLQ",
-	"ritornoCodOperatore": "JN",
-	"ritornoClasseVolo": "Y",
-	"ritornoDataPartenza": "2013-12-01 13:20",
-	"ritornoDataArrivo": "2013-12-01 17:50"	
-}
-```
-
-**REST (esito negativo)**
-```json
-{
-	"error": "Impossibile generare un preventivo: PRV0021 - DATI ERRATI NELLA 1 SISTEMAZIONE RICHIESTA"
+  "status": "OK",
+  "cod_pratica": "3248964",
+  "prezzo": "1.348,66",
+  "prezzoPsPlus": "52,60",
+  "andataCodVolo": "IG  7804 Y 21:05  2:10",
+  "andataAerPartenza": "MXP",
+  "andataAerArrivo": "SSH",
+  "andataCodOperatore": "IG  7804 Y 21:05  2:10",
+  "andataClasseVolo": "Y",
+  "andataDataPartenza": "2016-10-09 09:05",
+  "andataDataArrivo": "2016-10-10 02:10",
+  "ritornoCodVolo": "IG  7805 Y  0:30  4:05",
+  "ritornoAerPartenza": "SSH",
+  "ritornoAerArrivo": "MXP",
+  "ritornoCodOperatore": "IG  7805 Y  0:30  4:05",
+  "ritornoClasseVolo": "Y",
+  "ritornoDataPartenza": "2016-10-17 12:30",
+  "ritornoDataArrivo": "2016-10-17 04:05",
+  "commissioni": "",
+  "netto": "1"
 }
 ```
 
 **SOAP (esito positivo)**
-
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<bookingRoomsAllRS>
 		<response>
-			{ "status": "OK", "cod_pratica": "1374956", "prezzo": "1.295,42", "prezzoPsPlus": 0, "commissioni": "42.45", "netto": 1, "andataCodVolo": "JN 2625 Y 19:10 23:30", "andataAerPartenza": "BLQ", "andataAerArrivo": "RMF", "andataCodOperatore": "JN", "andataClasseVolo": "Y", "andataDataPartenza": "2013-11-25 19:10", "andataDataArrivo": "2013-11-01 23:30", "ritornoCodVolo": "JN 2626 Y 13:20 17:50", "ritornoAerPartenza": "RMF", "ritornoAerArrivo": "BLQ", "ritornoCodOperatore": "JN", "ritornoClasseVolo": "Y", "ritornoDataPartenza": "2013-12-01 13:20", "ritornoDataArrivo": "2013-12-01 17:50" }
+			{ "status": "OK", "cod_pratica": "3248964", "prezzo": "1.348,66", "prezzoPsPlus": "52,60", "andataCodVolo": "IG 7804 Y 21:05 2:10", "andataAerPartenza": "MXP", "andataAerArrivo": "SSH", "andataCodOperatore": "IG 7804 Y 21:05 2:10", "andataClasseVolo": "Y", "andataDataPartenza": "2016-10-09 09:05", "andataDataArrivo": "2016-10-10 02:10", "ritornoCodVolo": "IG 7805 Y 0:30 4:05", "ritornoAerPartenza": "SSH", "ritornoAerArrivo": "MXP", "ritornoCodOperatore": "IG 7805 Y 0:30 4:05", "ritornoClasseVolo": "Y", "ritornoDataPartenza": "2016-10-17 12:30", "ritornoDataArrivo": "2016-10-17 04:05", "commissioni": "", "netto": "1" }
 		</response>
 	</bookingRoomsAllRS>
-
-
-**SOAP (esito negativo)**
-
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<bookingRoomsAllRS>
-		<response>
-			{ "error": "Impossibile generare un preventivo: PRV0021 - DATI ERRATI NELLA 1 SISTEMAZIONE RICHIESTA" }
-		</response>
-	</bookingRoomsAllRS>
+```
 
 **Output**:
 
@@ -192,4 +163,108 @@ Descrizione campi:
 - **netto**: indica se il prezzo totale è netto o meno
 - i restanti campi sono autoesplicativi e descrivono le informazioni associate ai voli
 
-Nella definizione delle stanze viene usato il parametro **codice_hid**, che indica il codice associato alla camera da riservare. Nell'esempio c'è una sola stanza doppia **DB**. Questi parametri sono restituiti dalla chiamata checkRoomsAll.
+**NB:** Il prezzo potrebbe differire da quello restituito da *checkRoomsAll* nel momento in cui fossero presenti degli sconti.
+
+**Esempio Request & Response esito negativo: codice_hid errato**
+
+**REST**
+```json
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "data_inizio":"2016-10-09",
+         "data_fine":"2016-10-10",
+         "key_hotel":"MSS82865",
+         "rooms":[  
+            {  
+               "codice_hid":"DB VA4",
+               "codice_trattamento":"HAI",
+               "persons":[  
+                  {  
+                     "title":"Sig.",
+                     "name":"prova",
+                     "surname":"prova",
+                     "born":"1975-01-06",
+                     "phone":"+383382742333",
+                     "cf":""
+                  },
+                  {
+                    "title": "Sig.ra",
+                    "name": "prova",
+                    "surname": "prova",
+                    "born": "1976-08-26",
+                    "phone": "",
+                    "cf": ""
+                  }
+               ]
+            }
+         ],
+         "psplus":true,
+         "key_volo_andata": "000627975",
+         "classe_volo_1": "Y",
+         "key_volo_ritorno": "000628377"
+      }
+   }
+]
+
+{
+  "Error": "Volo richiesto non disponibile"
+}
+```
+
+**SOAP**
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<data_inizio>2016-10-09</data_inizio>
+			<data_fine>2016-10-10</data_fine>
+			<key_hotel>MSS82865</key_hotel>
+			<rooms>
+				<codice_hid>DB VA4</codice_hid>
+				<codice_trattamento>HAI</codice_trattamento>
+				<persons>
+					<person>
+						<title>Sig.</title>
+						<name>prova</name>
+						<surname>prova</surname>
+						<born>1975-01-06</born>
+						<phone>+383382742333</phone>
+						<cf></cf>
+					</person>
+					<person>
+						<title>Sig.ra</title>
+						<name>prova</name>
+						<surname>prova</surname>
+						<born>1976-08-26</born>
+						<phone></phone>
+						<cf></cf>
+					</person>
+				</persons>
+			</rooms>
+			<psplus>true</psplus>
+			<key_volo_andata>000627975</key_volo_andata>
+			<classe_volo_1>Y</classe_volo_1>
+			<key_volo_ritorno>000628377</key_volo_ritorno>
+		</core>
+	</1>
+
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<bookingRoomsAllRS>
+		<response>
+			{ "Error": "Volo richiesto non disponibile" }
+		</response>
+	</bookingRoomsAllRS>
+```
