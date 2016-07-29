@@ -7,6 +7,7 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 **Esempio Request:** 
 
 **REST**
+
 **(ricerca per tutte le strutture)** 
 ```json
 [  
@@ -46,6 +47,7 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 ```
 
 **SOAP**
+
 **(ricerca per tutte le strutture)**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
@@ -94,6 +96,7 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 **Esempio Response:** 
 
 **REST**
+
 **(ricerca di tutte le immagini)** 
 ```json
 [
@@ -141,6 +144,7 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 
 
 **SOAP**
+
 **(ricerca di tutte le descrizioni)**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>

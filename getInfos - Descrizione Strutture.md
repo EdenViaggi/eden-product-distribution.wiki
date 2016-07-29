@@ -7,6 +7,7 @@
 **Esempio Request:** 
 
 **REST**
+
 **(ricerca per tutte le strutture)** 
 ```json
 [  
@@ -46,6 +47,7 @@
 ```
 
 **SOAP**
+
 **(ricerca per tutte le strutture)**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
@@ -93,6 +95,7 @@
 **Esempio Response:** 
 
 **REST**
+
 **(ricerca per tutte le strutture)** 
 ```json
 [
@@ -122,6 +125,7 @@
 ```
 
 **SOAP**
+
 **(ricerca per tutte le strutture)**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
