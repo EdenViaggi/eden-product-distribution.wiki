@@ -16,8 +16,8 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
    },
    {  
       "core":{ 
-      	 "agentid": "330745",
-      	 "agentname": "Antonio", 
+         "agentid": "330745",
+         "agentname": "Antonio", 
          "codice_struttura":"001HMY79202H",
          "lang":"it",
          "data_inizio":"2016-10-09",
@@ -100,7 +100,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "codice_sistemazione": "TB PIN",
         "prezzo": "561.10",
         "prezzoPsPlus": "41.10",
-        "commissione_imp": "66.60",
+        "commissione_imp": "54.59",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -111,7 +111,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "carbon_tax": "0.00",
         "psFacoltativo": "N",
         "quotaBase": "444.00",
-        "importoCommissionabile": "444.00"
+        "importoCommissionabile": "363.93"
       },
       {
         "codice_hid": "TB VM",
@@ -122,7 +122,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "codice_sistemazione": "TB VM",
         "prezzo": "633.10",
         "prezzoPsPlus": "41.10",
-        "commissione_imp": "77.40",
+        "commissione_imp": "63.44",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -133,7 +133,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "carbon_tax": "0.00",
         "psFacoltativo": "N",
         "quotaBase": "516.00",
-        "importoCommissionabile": "516.00"
+        "importoCommissionabile": "422.95"
       },
       {
         "codice_hid": "TB PIN",
@@ -144,7 +144,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "codice_sistemazione": "TB PIN",
         "prezzo": "717.10",
         "prezzoPsPlus": "41.10",
-        "commissione_imp": "90.00",
+        "commissione_imp": "73.77",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -155,7 +155,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "carbon_tax": "0.00",
         "psFacoltativo": "N",
         "quotaBase": "600.00",
-        "importoCommissionabile": "600.00"
+        "importoCommissionabile": "491.80"
       },
       {
         "codice_hid": "TB VM",
@@ -166,7 +166,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "codice_sistemazione": "TB VM",
         "prezzo": "789.10",
         "prezzoPsPlus": "41.10",
-        "commissione_imp": "100.80",
+        "commissione_imp": "82.62",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -177,7 +177,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "carbon_tax": "0.00",
         "psFacoltativo": "N",
         "quotaBase": "672.00",
-        "importoCommissionabile": "672.00"
+        "importoCommissionabile": "550.82"
       },
       {
         "codice_hid": "TB PIN",
@@ -188,7 +188,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "codice_sistemazione": "TB PIN",
         "prezzo": "897.10",
         "prezzoPsPlus": "41.10",
-        "commissione_imp": "117.00",
+        "commissione_imp": "95.90",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -199,7 +199,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "carbon_tax": "0.00",
         "psFacoltativo": "N",
         "quotaBase": "780.00",
-        "importoCommissionabile": "780.00"
+        "importoCommissionabile": "639.34"
       },
       {
         "codice_hid": "TB VM",
@@ -210,7 +210,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "codice_sistemazione": "TB VM",
         "prezzo": "969.10",
         "prezzoPsPlus": "41.10",
-        "commissione_imp": "127.80",
+        "commissione_imp": "104.75",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -221,143 +221,10 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
         "carbon_tax": "0.00",
         "psFacoltativo": "N",
         "quotaBase": "852.00",
-        "importoCommissionabile": "852.00"
+        "importoCommissionabile": "698.36"
       }
     ],
-    "2": [
-      {
-        "codice_hid": "DB PIN",
-        "codice_hid_ext": "Camera doppia vista pineta",
-        "netto": "0",
-        "commissione": "15.00",
-        "codice_trattamento": "BB",
-        "codice_sistemazione": "DB PIN",
-        "prezzo": "547.40",
-        "prezzoPsPlus": "27.40",
-        "commissione_imp": "66.60",
-        "disponibilita": "5",
-        "pax": "2",
-        "chd": "0",
-        "desc_sistemazione": "Camera doppia vista pineta",
-        "prenota_sicuro": "76.00",
-        "ad_valutari": "0.00",
-        "ad_carburante": "0.00",
-        "carbon_tax": "0.00",
-        "psFacoltativo": "N",
-        "quotaBase": "444.00",
-        "importoCommissionabile": "444.00"
-      },
-      {
-        "codice_hid": "DB VM",
-        "codice_hid_ext": "Camera doppia vista mare",
-        "netto": "0",
-        "commissione": "15.00",
-        "codice_trattamento": "BB",
-        "codice_sistemazione": "DB VM",
-        "prezzo": "619.40",
-        "prezzoPsPlus": "27.40",
-        "commissione_imp": "77.40",
-        "disponibilita": "5",
-        "pax": "2",
-        "chd": "0",
-        "desc_sistemazione": "Camera doppia vista mare",
-        "prenota_sicuro": "76.00",
-        "ad_valutari": "0.00",
-        "ad_carburante": "0.00",
-        "carbon_tax": "0.00",
-        "psFacoltativo": "N",
-        "quotaBase": "516.00",
-        "importoCommissionabile": "516.00"
-      },
-      {
-        "codice_hid": "DB PIN",
-        "codice_hid_ext": "Camera doppia vista pineta",
-        "netto": "0",
-        "commissione": "15.00",
-        "codice_trattamento": "HB",
-        "codice_sistemazione": "DB PIN",
-        "prezzo": "703.40",
-        "prezzoPsPlus": "27.40",
-        "commissione_imp": "90.00",
-        "disponibilita": "5",
-        "pax": "2",
-        "chd": "0",
-        "desc_sistemazione": "Camera doppia vista pineta",
-        "prenota_sicuro": "76.00",
-        "ad_valutari": "0.00",
-        "ad_carburante": "0.00",
-        "carbon_tax": "0.00",
-        "psFacoltativo": "N",
-        "quotaBase": "600.00",
-        "importoCommissionabile": "600.00"
-      },
-      {
-        "codice_hid": "DB VM",
-        "codice_hid_ext": "Camera doppia vista mare",
-        "netto": "0",
-        "commissione": "15.00",
-        "codice_trattamento": "HB",
-        "codice_sistemazione": "DB VM",
-        "prezzo": "775.40",
-        "prezzoPsPlus": "27.40",
-        "commissione_imp": "100.80",
-        "disponibilita": "5",
-        "pax": "2",
-        "chd": "0",
-        "desc_sistemazione": "Camera doppia vista mare",
-        "prenota_sicuro": "76.00",
-        "ad_valutari": "0.00",
-        "ad_carburante": "0.00",
-        "carbon_tax": "0.00",
-        "psFacoltativo": "N",
-        "quotaBase": "672.00",
-        "importoCommissionabile": "672.00"
-      },
-      {
-        "codice_hid": "DB PIN",
-        "codice_hid_ext": "Camera doppia vista pineta",
-        "netto": "0",
-        "commissione": "15.00",
-        "codice_trattamento": "FB",
-        "codice_sistemazione": "DB PIN",
-        "prezzo": "883.40",
-        "prezzoPsPlus": "27.40",
-        "commissione_imp": "117.00",
-        "disponibilita": "5",
-        "pax": "2",
-        "chd": "0",
-        "desc_sistemazione": "Camera doppia vista pineta",
-        "prenota_sicuro": "76.00",
-        "ad_valutari": "0.00",
-        "ad_carburante": "0.00",
-        "carbon_tax": "0.00",
-        "psFacoltativo": "N",
-        "quotaBase": "780.00",
-        "importoCommissionabile": "780.00"
-      },
-      {
-        "codice_hid": "DB VM",
-        "codice_hid_ext": "Camera doppia vista mare",
-        "netto": "0",
-        "commissione": "15.00",
-        "codice_trattamento": "FB",
-        "codice_sistemazione": "DB VM",
-        "prezzo": "955.40",
-        "prezzoPsPlus": "27.40",
-        "commissione_imp": "127.80",
-        "disponibilita": "5",
-        "pax": "2",
-        "chd": "0",
-        "desc_sistemazione": "Camera doppia vista mare",
-        "prenota_sicuro": "76.00",
-        "ad_valutari": "0.00",
-        "ad_carburante": "0.00",
-        "carbon_tax": "0.00",
-        "psFacoltativo": "N",
-        "quotaBase": "852.00",
-        "importoCommissionabile": "852.00"
-      }
-    ]
+    ...
   }
 }
 ```
@@ -366,7 +233,7 @@ Serve per verificare la reale disponibilità delle stanze, mostrando le diverse 
 ```xml
 	<checkRoomsSSORS>
     <response>
-      { "info": { "key_hotel": "HMY79202" }, "rooms": { "1": [ { "codice_hid": "TB PIN", "codice_hid_ext": "Camera doppia con 3°letto vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "BB", "codice_sistemazione": "TB PIN", "prezzo": "561.10", "prezzoPsPlus": "41.10", "commissione_imp": "66.60", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "444.00", "importoCommissionabile": "444.00" }, { "codice_hid": "TB VM", "codice_hid_ext": "Camera doppia con 3°letto vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "BB", "codice_sistemazione": "TB VM", "prezzo": "633.10", "prezzoPsPlus": "41.10", "commissione_imp": "77.40", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "516.00", "importoCommissionabile": "516.00" }, { "codice_hid": "TB PIN", "codice_hid_ext": "Camera doppia con 3°letto vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "HB", "codice_sistemazione": "TB PIN", "prezzo": "717.10", "prezzoPsPlus": "41.10", "commissione_imp": "90.00", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "600.00", "importoCommissionabile": "600.00" }, { "codice_hid": "TB VM", "codice_hid_ext": "Camera doppia con 3°letto vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "HB", "codice_sistemazione": "TB VM", "prezzo": "789.10", "prezzoPsPlus": "41.10", "commissione_imp": "100.80", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "672.00", "importoCommissionabile": "672.00" }, { "codice_hid": "TB PIN", "codice_hid_ext": "Camera doppia con 3°letto vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "FB", "codice_sistemazione": "TB PIN", "prezzo": "897.10", "prezzoPsPlus": "41.10", "commissione_imp": "117.00", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "780.00", "importoCommissionabile": "780.00" }, { "codice_hid": "TB VM", "codice_hid_ext": "Camera doppia con 3°letto vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "FB", "codice_sistemazione": "TB VM", "prezzo": "969.10", "prezzoPsPlus": "41.10", "commissione_imp": "127.80", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "852.00", "importoCommissionabile": "852.00" } ], "2": [ { "codice_hid": "DB PIN", "codice_hid_ext": "Camera doppia vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "BB", "codice_sistemazione": "DB PIN", "prezzo": "547.40", "prezzoPsPlus": "27.40", "commissione_imp": "66.60", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "444.00", "importoCommissionabile": "444.00" }, { "codice_hid": "DB VM", "codice_hid_ext": "Camera doppia vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "BB", "codice_sistemazione": "DB VM", "prezzo": "619.40", "prezzoPsPlus": "27.40", "commissione_imp": "77.40", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "516.00", "importoCommissionabile": "516.00" }, { "codice_hid": "DB PIN", "codice_hid_ext": "Camera doppia vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "HB", "codice_sistemazione": "DB PIN", "prezzo": "703.40", "prezzoPsPlus": "27.40", "commissione_imp": "90.00", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "600.00", "importoCommissionabile": "600.00" }, { "codice_hid": "DB VM", "codice_hid_ext": "Camera doppia vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "HB", "codice_sistemazione": "DB VM", "prezzo": "775.40", "prezzoPsPlus": "27.40", "commissione_imp": "100.80", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "672.00", "importoCommissionabile": "672.00" }, { "codice_hid": "DB PIN", "codice_hid_ext": "Camera doppia vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "FB", "codice_sistemazione": "DB PIN", "prezzo": "883.40", "prezzoPsPlus": "27.40", "commissione_imp": "117.00", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "780.00", "importoCommissionabile": "780.00" }, { "codice_hid": "DB VM", "codice_hid_ext": "Camera doppia vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "FB", "codice_sistemazione": "DB VM", "prezzo": "955.40", "prezzoPsPlus": "27.40", "commissione_imp": "127.80", "disponibilita": "5", "pax": "2", "chd": "0", "desc_sistemazione": "Camera doppia vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "852.00", "importoCommissionabile": "852.00" } ] } }
+      { "info": { "key_hotel": "HMY79202" }, "rooms": { "1": [ { "codice_hid": "TB PIN", "codice_hid_ext": "Camera doppia con 3°letto vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "BB", "codice_sistemazione": "TB PIN", "prezzo": "561.10", "prezzoPsPlus": "41.10", "commissione_imp": "54.59", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "444.00", "importoCommissionabile": "363.93" }, { "codice_hid": "TB VM", "codice_hid_ext": "Camera doppia con 3°letto vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "BB", "codice_sistemazione": "TB VM", "prezzo": "633.10", "prezzoPsPlus": "41.10", "commissione_imp": "63.44", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "516.00", "importoCommissionabile": "422.95" }, { "codice_hid": "TB PIN", "codice_hid_ext": "Camera doppia con 3°letto vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "HB", "codice_sistemazione": "TB PIN", "prezzo": "717.10", "prezzoPsPlus": "41.10", "commissione_imp": "73.77", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "600.00", "importoCommissionabile": "491.80" }, { "codice_hid": "TB VM", "codice_hid_ext": "Camera doppia con 3°letto vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "HB", "codice_sistemazione": "TB VM", "prezzo": "789.10", "prezzoPsPlus": "41.10", "commissione_imp": "82.62", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "672.00", "importoCommissionabile": "550.82" }, { "codice_hid": "TB PIN", "codice_hid_ext": "Camera doppia con 3°letto vista pineta", "netto": "0", "commissione": "15.00", "codice_trattamento": "FB", "codice_sistemazione": "TB PIN", "prezzo": "897.10", "prezzoPsPlus": "41.10", "commissione_imp": "95.90", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista pineta", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "780.00", "importoCommissionabile": "639.34" }, { "codice_hid": "TB VM", "codice_hid_ext": "Camera doppia con 3°letto vista mare", "netto": "0", "commissione": "15.00", "codice_trattamento": "FB", "codice_sistemazione": "TB VM", "prezzo": "969.10", "prezzoPsPlus": "41.10", "commissione_imp": "104.75", "disponibilita": "5", "pax": "3", "chd": "1", "desc_sistemazione": "Camera doppia con 3°letto vista mare", "prenota_sicuro": "76.00", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "psFacoltativo": "N", "quotaBase": "852.00", "importoCommissionabile": "698.36" } ], ... } }
     </response>
   </checkRoomsSSORS>
 ```
