@@ -6,19 +6,19 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 
 **REST** 
 ```json
-	[  
-	   {  
-	      "auth":{  
-	         "username":"24515",
-	         "password":"P4T26O"
-	      }
-	   },
-	   {  
-	      "core":{
-	         "lang":"it"
-	      }
-	   }
-	]
+[  
+   {  
+      "auth":{  
+         "username":"46062",
+         "password":"GZGSUO"
+      }
+   },
+   {  
+      "core":{  
+         "lang":"it"
+      }
+   }
+]
 ```
 **SOAP**
 ```xml
@@ -26,8 +26,8 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 	<getPlacesRQ>
 	<0>
 		<auth>
-			<username>24515</username>
-			<password>P4T26O</password>
+			<username>46062</username>
+			<password>GZGSUO</password>
 		</auth>
 	</0>
 	<1>
@@ -39,25 +39,27 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 ```
 
 **Input:**
-- **username**
-- **password**
-- **lang**
+- **auth:**
+	- **username**
+	- **password**
+- **core:**
+	- **lang**
 
 **Esempio Response:**
 
 **REST**
 ```json
-	{
-	  "0": {
-	    "id": "2",
-	    "name": "Croazia"
-	  },
-	  "1": {
-	    "id": "7",
-	    "name": "Sicilia - Italia"
-	  },
-	  ...
-	}
+{
+  "0": {
+    "id": "2",
+    "name": "Croazia"
+  },
+  "1": {
+    "id": "10",
+    "name": "Sudafrica"
+  },
+  ...
+}
 ```
 
 **SOAP**
@@ -65,7 +67,7 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getPlacesRS>
 		<response>
-			{ "0": { "id": "2", "name": "Croazia" }, "1": { "id": "7", "name": "Sicilia - Italia" }, ... }
+			{ "0": { "id": "2", "name": "Croazia" }, "1": { "id": "10", "name": "Sudafrica" }, ... }
 		</response>
 	</getPlacesRS>
 ```
@@ -81,7 +83,7 @@ Tale funzione permette di ottenere tutte le località in cui Eden Viaggi possied
 [  
    {  
       "auth":{  
-         "username":"24515",
+         "username":"46062",
          "password":""
       }
    },
