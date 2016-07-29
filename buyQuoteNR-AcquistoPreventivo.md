@@ -1,16 +1,17 @@
-#buyQuoteNR - Acquisto Preventivo
-
-**Descrizione:** Tramite questa funzione è possibile acquistare un preventivo precedentemente generato dalla funzione getQuoteSSO senza registrare le tratte aeree. Questa funzione è identica alla precedente se non per l'assenza dell'array routes. 
+**Descrizione:**
+Tramite questa funzione è possibile acquistare un preventivo precedentemente generato dalla funzione *getQuoteSSO* senza registrare le tratte aeree. Questa funzione è identica alla precedente se non per l'assenza dell'array routes. 
 
 
 **Esempio Request:** Si supponga di aver generato in precedenza un preventivo con id_session 130315934959000005169574 e id_quote 2113970
 
 **REST** 
 ```json
-{
-	"idSessione": "130315934959000005169574",
-	"idQuote": "2113970"
-}
+]
+	{
+		"idSessione": "130315934959000005169574",
+		"idQuote": "2113970"
+	}
+]
 ```
 
 **SOAP**
