@@ -6,7 +6,8 @@
 
 **Esempio Request:** 
 
-**REST** 
+**REST**
+**(ricerca per tutte le strutture)** 
 ```json
 [  
    {  
@@ -21,9 +22,29 @@
       }
    }
 ]
+
+**(ricerca per 2 singole strutture)**
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "lang":"it",
+         "ids": [
+         	"72209",
+         	"58438"
+         ]
+      }
+   }
+]
 ```
 
 **SOAP**
+**(ricerca per tutte le strutture)**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<0>
@@ -37,6 +58,25 @@
 			<lang>it</lang>
 		</core>
 	</1>
+
+**(ricerca per 2 singole strutture)**
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+			<ids>
+				<id>72209</id>
+				<id>58438</id>
+			</ids>
+		</core>
+	</1>
 ```
 
 **Input:**:
@@ -47,7 +87,8 @@
 
 **Esempio Response:** 
 
-**REST (ricerca di tutte le descrizioni)** 
+**REST**
+**(ricerca per tutte le strutture)** 
 ```json
 [
 	{
@@ -56,10 +97,26 @@
 	},
 	...
 ]
+
+**(ricerca per 2 singole strutture)**
+[
+  {
+    "id": "72209",
+    "link": "http://images.edenviaggi.it/ws/76588.html"
+  },
+  {
+    "id": "58438",
+    "link": "http://images.edenviaggi.it/ws/75277.html"
+  },
+  {
+    "lang": "it"
+  }
+]
 ```
 
-**SOAP (ricerca di tutte le descrizioni)**
-
+**SOAP**
+**(ricerca per tutte le strutture)**
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getInfosRS>
 		<response>
@@ -68,23 +125,11 @@
 	</getInfosRS>
 
 
-**REST** 
-```json
-[
-  {
-    "id": "72209",
-    "link": "http://images.edenviaggi.it/ws/76588.html"
-  },
-  ...
-]
-```
-
-**SOAP**
-```xml
-<?xml version="1.0" encoding="UTF-8" ?>
+**(ricerca per 2 singole strutture)**
+	<?xml version="1.0" encoding="UTF-8" ?>
 	<getInfosRS>
 		<response>
-			[ { "id": "72209", "link": "http://images.edenviaggi.it/ws/76588.html" }, ... ]
+			[ { "id": "72209", "link": "http://images.edenviaggi.it/ws/76588.html" }, { "id": "58438", "link": "http://images.edenviaggi.it/ws/75277.html" }, { "lang": "it" } ]
 		</response>
 	</getInfosRS>
 ```
