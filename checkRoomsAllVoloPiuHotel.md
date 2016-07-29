@@ -7,8 +7,8 @@
 [  
    {  
       "auth":{  
-         "username":"24515",
-         "password":"P4T26O"
+         "username":"46062",
+         "password":"GZGSUO"
       }
    },
    {  
@@ -37,8 +37,8 @@
 ```xml
 	<0>
 		<auth>
-			<username>24515</username>
-			<password>P4T26O</password>
+			<username>46062</username>
+			<password>GZGSUO</password>
 		</auth>
 	</0>
 	<1>
@@ -112,12 +112,12 @@
         "codice_hid": "C3 VA4",
         "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle",
         "netto": "0",
-        "commissione": "13.00",
+        "commissione": "15.00",
         "codice_trattamento": "AI",
         "codice_sistemazione": "C3 VA4",
         "prezzo": "1871.61",
         "prezzoPsPlus": "78.90",
-        "commissione_imp": "145.86",
+        "commissione_imp": "168.30",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -133,12 +133,12 @@
         "codice_hid": "C3 VA4",
         "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle",
         "netto": "0",
-        "commissione": "13.00",
+        "commissione": "15.00",
         "codice_trattamento": "HAI",
         "codice_sistemazione": "C3 VA4",
         "prezzo": "1997.61",
         "prezzoPsPlus": "78.90",
-        "commissione_imp": "162.24",
+        "commissione_imp": "187.20",
         "disponibilita": "5",
         "pax": "3",
         "chd": "1",
@@ -151,7 +151,50 @@
         "importoCommissionabile": "1248.00"
       }
     ],
-    ...
+    "2": [
+      {
+        "codice_hid": "DB VA4",
+        "codice_hid_ext": "Camera doppia Camere Vacation 4 stelle",
+        "netto": "0",
+        "commissione": "15.00",
+        "codice_trattamento": "AI",
+        "codice_sistemazione": "DB VA4",
+        "prezzo": "1379.62",
+        "prezzoPsPlus": "52.60",
+        "commissione_imp": "131.10",
+        "disponibilita": "5",
+        "pax": "2",
+        "chd": "0",
+        "ad_valutari": "0.00",
+        "ad_carburante": "0.00",
+        "carbon_tax": "0.00",
+        "prenota_sicuro": "228.00",
+        "desc_sistemazione": "Camera doppia Camere Vacation 4 stelle",
+        "quotaBase": "874.00",
+        "importoCommissionabile": "874.00"
+      },
+      {
+        "codice_hid": "DB VA4",
+        "codice_hid_ext": "Camera doppia Camere Vacation 4 stelle",
+        "netto": "0",
+        "commissione": "15.00",
+        "codice_trattamento": "HAI",
+        "codice_sistemazione": "DB VA4",
+        "prezzo": "1463.62",
+        "prezzoPsPlus": "52.60",
+        "commissione_imp": "143.70",
+        "disponibilita": "5",
+        "pax": "2",
+        "chd": "0",
+        "ad_valutari": "0.00",
+        "ad_carburante": "0.00",
+        "carbon_tax": "0.00",
+        "prenota_sicuro": "228.00",
+        "desc_sistemazione": "Camera doppia Camere Vacation 4 stelle",
+        "quotaBase": "958.00",
+        "importoCommissionabile": "958.00"
+      }
+    ]
   }
 }
 ```
@@ -160,7 +203,7 @@
 ```xml
 	<checkRoomsVoloPiuHotelRS>
 		<response>
-			{ "info": { "key_hotel": "MSS82865", "flights": { "apt_partenza": "MXP", "apt_destino": "SSH", "volo_andata_data_partenza": "2016-10-09", "volo_andata_ora_partenza": "21:05", "volo_andata_data_arrivo": "2016-10-09", "volo_andata_ora_arrivo": "2:10", "volo_andata_sigla": "IG", "volo_andata_numero": "7804", "key_volo_andata": "000627975", "classe_volo_1": "Y", "dispo_volo": "20", "volo_ritorno_data_partenza": "2016-10-17", "volo_ritorno_ora_partenza": "0:30", "volo_ritorno_data_arrivo": "2016-10-17", "volo_ritorno_ora_arrivo": "4:05", "volo_ritorno_sigla": "IG", "volo_ritorno_numero": "7805", "key_volo_ritorno": "000628377", "prezzi_acc_adulti": "112,51", "prezzi_acc_child": "103,69", "prezzi_acc_infant": "0,00", "prezzi_acc_file": "0,00", "scali1": "", "scali2": "" } }, "rooms": { "1": [ { "codice_hid": "C3 VA4", "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle", "netto": "0", "commissione": "13.00", "codice_trattamento": "AI", "codice_sistemazione": "C3 VA4", "prezzo": "1871.61", "prezzoPsPlus": "78.90", "commissione_imp": "145.86", "disponibilita": "5", "pax": "3", "chd": "1", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "342.00", "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle", "quotaBase": "1122.00", "importoCommissionabile": "1122.00" }, { "codice_hid": "C3 VA4", "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle", "netto": "0", "commissione": "13.00", "codice_trattamento": "HAI", "codice_sistemazione": "C3 VA4", "prezzo": "1997.61", "prezzoPsPlus": "78.90", "commissione_imp": "162.24", "disponibilita": "5", "pax": "3", "chd": "1", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "342.00", "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle", "quotaBase": "1248.00", "importoCommissionabile": "1248.00" } ], ... } }
+			{ "info": { "key_hotel": "MSS82865", "flights": { "apt_partenza": "MXP", "apt_destino": "SSH", "volo_andata_data_partenza": "2016-10-09", "volo_andata_ora_partenza": "21:05", "volo_andata_data_arrivo": "2016-10-09", "volo_andata_ora_arrivo": "2:10", "volo_andata_sigla": "IG", "volo_andata_numero": "7804", "key_volo_andata": "000627975", "classe_volo_1": "Y", "dispo_volo": "20", "volo_ritorno_data_partenza": "2016-10-17", "volo_ritorno_ora_partenza": "0:30", "volo_ritorno_data_arrivo": "2016-10-17", "volo_ritorno_ora_arrivo": "4:05", "volo_ritorno_sigla": "IG", "volo_ritorno_numero": "7805", "key_volo_ritorno": "000628377", "prezzi_acc_adulti": "112,51", "prezzi_acc_child": "103,69", "prezzi_acc_infant": "0,00", "prezzi_acc_file": "0,00", "scali1": "", "scali2": "" } }, "rooms": { "1": [ { "codice_hid": "C3 VA4", "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle", "netto": "0", "commissione": "15.00", "codice_trattamento": "AI", "codice_sistemazione": "C3 VA4", "prezzo": "1871.61", "prezzoPsPlus": "78.90", "commissione_imp": "168.30", "disponibilita": "5", "pax": "3", "chd": "1", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "342.00", "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle", "quotaBase": "1122.00", "importoCommissionabile": "1122.00" }, { "codice_hid": "C3 VA4", "codice_hid_ext": "Camera 3 persone Camere Vacation 4 stelle", "netto": "0", "commissione": "15.00", "codice_trattamento": "HAI", "codice_sistemazione": "C3 VA4", "prezzo": "1997.61", "prezzoPsPlus": "78.90", "commissione_imp": "187.20", "disponibilita": "5", "pax": "3", "chd": "1", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "342.00", "desc_sistemazione": "Camera 3 persone Camere Vacation 4 stelle", "quotaBase": "1248.00", "importoCommissionabile": "1248.00" } ], "2": [ { "codice_hid": "DB VA4", "codice_hid_ext": "Camera doppia Camere Vacation 4 stelle", "netto": "0", "commissione": "15.00", "codice_trattamento": "AI", "codice_sistemazione": "DB VA4", "prezzo": "1379.62", "prezzoPsPlus": "52.60", "commissione_imp": "131.10", "disponibilita": "5", "pax": "2", "chd": "0", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "228.00", "desc_sistemazione": "Camera doppia Camere Vacation 4 stelle", "quotaBase": "874.00", "importoCommissionabile": "874.00" }, { "codice_hid": "DB VA4", "codice_hid_ext": "Camera doppia Camere Vacation 4 stelle", "netto": "0", "commissione": "15.00", "codice_trattamento": "HAI", "codice_sistemazione": "DB VA4", "prezzo": "1463.62", "prezzoPsPlus": "52.60", "commissione_imp": "143.70", "disponibilita": "5", "pax": "2", "chd": "0", "ad_valutari": "0.00", "ad_carburante": "0.00", "carbon_tax": "0.00", "prenota_sicuro": "228.00", "desc_sistemazione": "Camera doppia Camere Vacation 4 stelle", "quotaBase": "958.00", "importoCommissionabile": "958.00" } ] } }
 		</response>
 	</checkRoomsVoloPiuHotelRS>
 ```
@@ -210,13 +253,13 @@ Note:
 [  
    {  
       "auth":{  
-         "username":"24515",
-         "password":"P4T26O"
+         "username":"46062",
+         "password":"GZGSUO"
       }
    },
    {  
       "core":{  
-         "codice_struttura":"qwer",
+         "codice_struttura":"asdf",
          "lang":"it",
          "data_inizio":"2016-10-09",
          "data_fine":"2016-10-16",
@@ -245,29 +288,29 @@ Note:
 **SOAP**
 ```xml
 	<0>
-		<auth>
-			<username>24515</username>
-			<password>P4T26O</password>
-		</auth>
-	</0>
-	<1>
-		<core>
-			<codice_struttura>001MSS82865H</codice_struttura>
-			<lang>it</lang>
-			<data_inizio>2016-10-09</data_inizio>
-			<data_fine>2016-10-16</data_fine>
-			<aeroporto>MXP</aeroporto>
-			<rooms>
-				<room>
-					<adults>2</adults>
-					<childs>3</childs>
-				</room>
-				<room>
-					<adults>2</adults>
-				</room>
-			</rooms>
-		</core>
-	</1>
+    <auth>
+      <username>46062</username>
+      <password>GZGSUO</password>
+    </auth>
+  </0>
+  <1>
+    <core>
+      <codice_struttura>asdf</codice_struttura>
+      <lang>it</lang>
+      <data_inizio>2016-10-09</data_inizio>
+      <data_fine>2016-10-16</data_fine>
+      <aeroporto>MXP</aeroporto>
+      <rooms>
+        <room>
+          <adults>2</adults>
+          <childs>3</childs>
+        </room>
+        <room>
+          <adults>2</adults>
+        </room>
+      </rooms>
+    </core>
+  </1>
   
 
   <checkRoomsAllRS>
