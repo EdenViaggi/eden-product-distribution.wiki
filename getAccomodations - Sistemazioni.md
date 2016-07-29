@@ -1,64 +1,80 @@
-#getAccomodations - Sistemazioni
+**Descrizione:**
 
-**Descrizione:** Permette di ottenere tutte le tipologie di sistemazione.
+Permette di ottenere tutte le tipologie di sistemazione.
 
 **Esempio Request:** 
 
-**REST** 
+**REST**
+
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"lang": "it"
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{
+         "lang":"it"
+      }
+   }
+]
 ```
 
 **SOAP**
 
-	<getAccomodationsRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<lang>it</lang>
-	</getAccomodationsRQ>
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+		</core>
+	</1>
+```
 
 **Input:**:
-- **username/password:** username e password assegnati
-- **lang:** facoltativo; la lingua in ciu si vogliono prelevare le informazioni
+- **auth:**
+	- **username/password:** username e password assegnati
+- **core:**
+	- **lang:** facoltativo; lingua in cui si vogliono prelevare le informazioni
+
 
 **Esempio Response:** 
 
-**REST** 
+**REST**
+
 ```json
 {
-	"0": {
-		"id": "DB*STD",
-		"txt": "Camera doppia standard"
-	},
-	"1": {
-		"id": "SB*STD",
-		"txt": "Camera singola standard"
-	},
-	"2": {
-		"id": "C3*STD",
-		"txt": "Camera 3 persone standard"
-	},
-	"3": {
-		"id": "DB****",
-		"txt": "Camera doppia"
-	},
-	"4": {
-		"id": "SB****",
-		"txt": "Camera singola"
-	},....,
-	"lang": "it"
+  "0": {
+    "id": "DB STD",
+    "txt": "Camera doppia Standard"
+  },
+  "1": {
+    "id": "SB FEE",
+    "txt": "Camera singola Gratis"
+  },
+  "2": {
+    "id": "C3 STD",
+    "txt": "Camera 3 persone Standard"
+  },
+  ...
 }
 ```
 
 **SOAP**
 
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
-	<getAccomodationsRS>
+	<getVideoRS>
 		<response>
-			{ "0": { "id": "DB*STD", "txt": "Camera doppia standard" }, "1": { "id": "SB*STD", "txt": "Camera singola standard" }, "2": { "id": "C3*STD", "txt": "Camera 3 persone standard" }, "3": { "id": "DB****", "txt": "Camera doppia" }, "4": { "id": "SB****", "txt": "Camera singola" },...., "lang": "it" }
+			{ "0": { "id": "DB STD", "txt": "Camera doppia Standard" }, "1": { "id": "SB FEE", "txt": "Camera singola Gratis" }, "2": { "id": "C3 STD", "txt": "Camera 3 persone Standard" }, ... }
 		</response>
-	</getAccomodationsRS>
+	</getVideoRS>
+```
