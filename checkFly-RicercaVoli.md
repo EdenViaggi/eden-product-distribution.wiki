@@ -6,34 +6,51 @@
 
 **REST** 
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"apt_from": "MXP",
-	"apt_to": "SSH",
-	"data_partenza": "2013-03-24",
-	"data_rientro": "2013-03-31",
-	"classe": "Y",
-	"adulti": 2,
-	"children": 0,
-	"infant": 0
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "apt_from":"MXP",
+         "apt_to":"RMF",
+         "data_partenza":"2016-10-02",
+         "data_rientro":"2016-10-09",
+         "classe":"Y",
+         "adulti":2,
+         "children":1,
+         "infant":0
+      }
+   }
+]
 ```
 
 **SOAP**
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<apt_from>MXP</apt_from>
+			<apt_to>RMF</apt_to>
+			<data_partenza>2016-10-02</data_partenza>
+			<data_rientro>2016-10-09</data_rientro>
+			<classe>Y</classe>
+			<adulti>2</adulti>
+			<children>1</children>
+			<infant>0</infant>
+		</core>
+	</1>
+```
 	
-	<checkFlyRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<apt_from>MXP</apt_from>
-		<apt_to>SSH</apt_to>
-		<data_partenza>2013-03-24</data_partenza>
-		<data_rientro>2013-03-31</data_rientro>
-		<classe>Y</classe>
-		<adulti>2</adulti>
-		<children>0</children>
-		<infant>0</infant>		
-	</checkFlyRQ>
 
 **Input:**:
 - **username/password:** username e password assegnate
@@ -50,63 +67,23 @@
 
 **REST (esito positivo)**
 ```json
-[
-	{
-		"key_pacchetto": "2316",
-		"prezzo_adulto": "200.00",
-		"prezzo_child": "0.00",
-		"prezzo_infant": "0.00",
-		"commisioni": "Y",
-		"perc_commissioni": "5.00",
-		"a_key_volo": "229803",
-		"a_apt_partenza_codice": "MXP",
-		"a_apt_destino_codice": "SSH",
-		"a_dt_partenza": "2013-11-24",
-		"a_ora_partenza": "7.00",
-		"a_ora_arrivo": "12.10",
-		"a_sigla_compagnia": "BV ",
-		"a_nome_compagnia": "BLUE PANORAMA",
-		"a_numero_volo": "744",
-		"a_classe": "Y",
-		"r_key_volo": "229816",
-		"r_apt_partenza_codice": "SSH",
-		"r_apt_destino_codice": "MXP",
-		"r_data_partenza": "2013-11-31",
-		"r_ora_partenza": "22.10",
-		"r_ora_arrivo": "2.40",
-		"r_sigla_compagnia": "BV",
-		"r_nome_compagnia": "BLUE PANORAMA",
-		"r_numero_volo": "745",
-		"r_classe": "Y"
-	}
-]
+
 ```
 
 **REST (esito negativo)**
 ```json
-{
-	"error": "nessuna soluzione trovata"
-}
+
 ```
 
 **SOAP (esito positivo)**
+```xml
 
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<checkFlyRS>
-		<response>
-			[ { "key_pacchetto": "2316", "prezzo_adulto": "200.00", "prezzo_child": "0.00", "prezzo_infant": "0.00", "commisioni": "Y", "perc_commissioni": "5.00", "a_key_volo": "229803", "a_apt_partenza_codice": "MXP", "a_apt_destino_codice": "SSH", "a_dt_partenza": "2013-11-24", "a_ora_partenza": "7.00", "a_ora_arrivo": "12.10", "a_sigla_compagnia": "BV ", "a_nome_compagnia": "BLUE PANORAMA", "a_numero_volo": "744", "a_classe": "Y", "r_key_volo": "229816", "r_apt_partenza_codice": "SSH", "r_apt_destino_codice": "MXP", "r_data_partenza": "2013-11-31", "r_ora_partenza": "22.10", "r_ora_arrivo": "2.40", "r_sigla_compagnia": "BV", "r_nome_compagnia": "BLUE PANORAMA", "r_numero_volo": "745", "r_classe": "Y" } ]
-		</response>
-	</checkFlyRS>
+```
 
 SOAP (esito negativo) XML:
+```xml
 
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<checkFlyRS>
-		<response>
-			{ "error": "nessuna soluzione trovata" }
-		</response>
-	</checkFlyRS>
-
+```
 
 **NB**: il risultato contiene i campi necessari per terminare la prenotazione di un volo: i campi da "ricordare" sono **key_pacchetto** e **a_dt_partenza**.
 

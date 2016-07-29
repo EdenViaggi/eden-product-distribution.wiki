@@ -1,72 +1,104 @@
-#bookEdenFly - Prenotazione Volo
-
-**Descrizione:** La prenotazione di un volo avviene tramite la chiamata alla funzione bookFly. Alcuni parametri sono ottenuti dalla funzione precendente (checkFly), in particolare: **key_pacchetto** e **a_dt_partenza**.
+**Descrizione:**
+La prenotazione di un volo avviene tramite la chiamata alla funzione bookFly. Alcuni parametri sono ottenuti dalla funzione precendente (checkFly), in particolare: **key_pacchetto** e **a_dt_partenza**.
 
 **Esempio Request:** prenotazione di un volo in data 24/11/2013 da Milano Malpensa a Sharm El Sheik con ritorno per due adulti.
 
 **REST** 
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"key_pacchetto": "2316",
-	"a_dt_partenza": "2013-11-24",
-	"adulti": 2,
-	"bambini": 0,
-	"infanti": 0,
-	"passeggeri": [
-		{
-			"title": "Mr",
-			"name": "Test1",
-			"surname": "TestSurname",
-			"born": "1976-08-26",
-			"phone": "",
-			"cf": ""
-		},
-		{
-			"title": "Mrs",
-			"name": "Test2",
-			"surname": "Test2Surname",
-			"born": "1974-08-26",
-			"phone": "",
-			"cf": ""
-		}
-	]
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "key_pacchetto":"2316",
+         "a_dt_partenza":"2013-03-24",
+         "adulti":"2",
+         "bambini":"1",
+         "infanti":"0",
+         "passeggeri":[  
+            {  
+               "title":"Sig.",
+               "name":"prova",
+               "surname":"prova",
+               "born":"1975-01-06",
+               "phone":"+383382742333",
+               "cf":""
+            },
+            {  
+               "title":"Sig.ra",
+               "name":"prova",
+               "surname":"prova",
+               "born":"1976-08-26",
+               "phone":"",
+               "cf":""
+            },
+            {  
+               "title":"",
+               "name":"prova",
+               "surname":"prova",
+               "born":"2010-03-01",
+               "phone":"",
+               "cf":""
+            }
+         ]
+      }
+   }
+]
 ```
 
 **SOAP**
-	
-	<bookEdenFlyRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<key_pacchetto>2316</key_pacchetto>
-		<a_dt_partenza>2013-11-24</a_dt_partenza>
-		<adulti>2</adulti>
-		<bambini>0</bambini>
-		<infanti>0</infanti>
-		<passeggeri>
-			<passeggero>
-				<title>Mr</title>
-				<name>Test1</name>
-				<surname>TestSurname</surname>
-				<born>1976-08-26</born>
-				<phone></phone>
-				<cf></cf>
-			</passeggero>
-			<passeggero>
-				<title>Mrs</title>
-				<name>Test2</name>
-				<surname>Test2Surname</surname>
-				<born>1974-08-26</born>
-				<phone></phone>
-				<cf></cf>
-			</passeggero>
-		</passeggeri>	
-	</bookEdenFlyRQ>
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<key_pacchetto>2316</key_pacchetto>
+			<a_dt_partenza>2013-03-24</a_dt_partenza>
+			<adulti>2</adulti>
+			<bambini>1</bambini>
+			<infanti>0</infanti>
+			<passeggeri>
+				<passeggero>
+					<title>Sig.</title>
+					<name>prova</name>
+					<surname>prova</surname>
+					<born>1975-01-06</born>
+					<phone>+383382742333</phone>
+					<cf></cf>
+				</passeggero>
+				<passeggero>
+					<title>Sig.ra</title>
+					<name>prova</name>
+					<surname>prova</surname>
+					<born>1976-08-26</born>
+					<phone></phone>
+					<cf></cf>
+				</passeggero>
+				<passeggero>
+					<title></title>
+					<name>prova</name>
+					<surname>prova</surname>
+					<born>2010-03-01</born>
+					<phone></phone>
+					<cf></cf>
+				</passeggero>
+			</passeggeri>		
+		</core>
+	</1>
+```
 
 **Input:**:
-- **username/password:** username e password assegnati
+- **auth:**
+   - **usernae/password:** username e password assegnati
 - **key_pacchetto:** codice associato al volo richiesto, ossia il parametro **key_pacchetto** restituito dalla funzione **checkFly**
 - **a_dt_partenza:** data di partenza in formato YYYY-MM-DD, ossia il parametro **a_dt_partenza** restituito dalla funzione **checkFly**
 - **adulti:** n° adulti (più di 12 anni) che viaggeranno; massimo 4
@@ -85,124 +117,80 @@
 **REST (esito positivo)** 
 ```json
 {
-	"status": "OK",
-	"cod_pratica": "2188096",
-	"prezzo": "1.001,00",
-	"commissioni": "15,00",
-	"netto": 1,
-	"righePreventivo": [
-		{
-			"tipo": "Volo Andata",
-			"quantita": " 2",
-			"importo": "300,00",
-			"segno": "+",
-			"descrizione": "Volo MILANO MALPENSA/SHARM EL SHEIKH",
-			"in": "24/11/13",
-			"out": "",
-			"aer_partenza": "MXP",
-			"aer_arrivo": "SSH",
-			"cod_volo": "BV 744 Y 7:00 12:10",
-			"operatore_volo": "BV",
-			"classe_volo": "Y",
-			"extra": ""
-		},
-		{
-			"tipo": "Descrizione",
-			"quantita": "",
-			"importo": "",
-			"segno": "",
-			"descrizione": "BV 744 Y 7:00 12:10 Pax: 2Ad.- 1Ch."
-		},
-		{
-			"tipo": "Voci varie",
-			"quantita": " 1",
-			"importo": "66,18",
-			"segno": "+",
-			"descrizione": "Adeguamento carburante"
-		},
-		{
-			"tipo": "Voci varie",
-			"quantita": " 2",
-			"importo": "188,34",
-			"segno": "+",
-			"descrizione": "Oneri ADULTI"
-		},
-		{
-			"tipo": "Voci varie",
-			"quantita": " 1",
-			"importo": "90,38",
-			"segno": "+",
-			"descrizione": "Oneri CHILD"
-		},
-		{
-			"tipo": "Volo Ritorno",
-			"quantita": " 2",
-			"importo": "",
-			"segno": "",
-			"descrizione": "Volo SHARM EL SHEIKH/MILANO MALPENSA",
-			"in": "31/11/13",
-			"out": "31/11/13",
-			"aer_partenza": "SSH",
-			"aer_arrivo": "MXP",
-			"cod_volo": "BV 745 Y 22:10 2:40",
-			"operatore_volo": "BV",
-			"classe_volo": "Y",
-			"extra": ""
-		},
-		{
-			"tipo": "Descrizione",
-			"quantita": "",
-			"importo": "",
-			"segno": "",
-			"descrizione": "BV 745 Y 22:10 2:40 Pax:2Ad.-1Ch."
-		},
-		{
-			"tipo": "Assicurazione Obbligatoria",
-			"quantita": " 2",
-			"importo": "282,00",
-			"segno": "+",
-			"descrizione": "Prenota Sicuro"
-		},
-		{
-			"tipo": "Assicurazione facoltativa",
-			"quantita": " 2",
-			"importo": "74,10",
-			"segno": "+",
-			"descrizione": "Prenota Sicuro PLUS (facoltativo)"
-		}
-	]
+  "cod_pratica": "3569396",
+  "prezzo": {
+    "totalDescriptionReference": "Totale pratica",
+    "totalAmount": "              149,31"
+  },
+  "netto": "",
+  "righePreventivo": [
+    {
+      "tipo": "Volo Andata",
+      "quantita": "  3",
+      "importo": "           150,00",
+      "segno": "+",
+      "descrizione": "Volo MILANO MALPENSA/SHARM EL SHEIKH",
+      "in": "24/03/13  7:00",
+      "out": "24/03/13 12:10",
+      "aer_partenza": "MXP",
+      "aer_arrivo": "SSH",
+      "cod_volo": "BV  744 Y  7:00 12:10",
+      "operatore_volo": "BV",
+      "classe_volo": "Y"
+    },
+    {
+      "descrizione": "BV  744 Y  7:00 12:10 Pax:  2Ad.-  1Ch."
+    },
+    {
+      "descrizione": "Trattasi di volo ITC"
+    },
+    {
+      "tipo": "Voci varie",
+      "quantita": "  1",
+      "importo": "             6,81",
+      "segno": "+",
+      "descrizione": "ETS (CARBON TAX)"
+    },
+    {
+      "tipo": "Volo Ritorno",
+      "quantita": "  3",
+      "descrizione": "Volo SHARM EL SHEIKH/MILANO MALPENSA",
+      "in": "31/03/13 22:10",
+      "out": "01/04/13  2:40",
+      "aer_partenza": "SSH",
+      "aer_arrivo": "MXP",
+      "cod_volo": "BV  745 Y 22:10  2:40",
+      "operatore_volo": "BV",
+      "classe_volo": "Y"
+    },
+    {
+      "descrizione": "BV  745 Y 22:10  2:40 Pax:  2Ad.-  1Ch."
+    },
+    {
+      "descrizione": "Trattasi di volo ITC"
+    },
+    {
+      "tipo": "Voci varie",
+      "quantita": "  1",
+      "importo": "             7,50",
+      "segno": "-",
+      "descrizione": "Sconto incondizionato Agenzia"
+    }
+  ]
 }
 ```
 
-**REST (esito negativo)**
-
-	[
-		{
-			"status": "KO"
-		},
-		{
-			"message": "Impossibile generare un preventivo"
-		}
-	]
-
 **SOAP (esito positivo)**
-
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<bookEdenFlyRS>
 		<response>
-			{ "status": "OK", "cod_pratica": "2188096", "prezzo": "1.001,00", "commissioni": "15,00", "netto": 1, "righePreventivo": [ { "tipo": "Volo Andata", "quantita": " 2", "importo": "300,00", "segno": "+", "descrizione": "Volo MILANO MALPENSA/SHARM EL SHEIKH", "in": "24/11/13", "out": "", "aer_partenza": "MXP", "aer_arrivo": "SSH", "cod_volo": "BV 744 Y 7:00 12:10", "operatore_volo": "BV", "classe_volo": "Y", "extra": "" }, { "tipo": "Descrizione", "quantita": "", "importo": "", "segno": "", "descrizione": "BV 744 Y 7:00 12:10 Pax: 2Ad.- 1Ch." }, { "tipo": "Voci varie", "quantita": " 1", "importo": "66,18", "segno": "+", "descrizione": "Adeguamento carburante" }, { "tipo": "Voci varie", "quantita": " 2", "importo": "188,34", "segno": "+", "descrizione": "Oneri ADULTI" }, { "tipo": "Voci varie", "quantita": " 1", "importo": "90,38", "segno": "+", "descrizione": "Oneri CHILD" }, { "tipo": "Volo Ritorno", "quantita": " 2", "importo": "", "segno": "", "descrizione": "Volo SHARM EL SHEIKH/MILANO MALPENSA", "in": "31/11/13", "out": "31/11/13", "aer_partenza": "SSH", "aer_arrivo": "MXP", "cod_volo": "BV 745 Y 22:10 2:40", "operatore_volo": "BV", "classe_volo": "Y", "extra": "" }, { "tipo": "Descrizione", "quantita": "", "importo": "", "segno": "", "descrizione": "BV 745 Y 22:10 2:40 Pax:2Ad.-1Ch." }, { "tipo": "Assicurazione Obbligatoria", "quantita": " 2", "importo": "282,00", "segno": "+", "descrizione": "Prenota Sicuro" }, { "tipo": "Assicurazione facoltativa", "quantita": " 2", "importo": "74,10", "segno": "+", "descrizione": "Prenota Sicuro PLUS (facoltativo)" } ] }
+			{ "cod_pratica": "3569396", "prezzo": { "totalDescriptionReference": "Totale pratica", "totalAmount": " 149,31" }, "netto": "", "righePreventivo": [ { "tipo": "Volo Andata", "quantita": " 3", "importo": " 150,00", "segno": "+", "descrizione": "Volo MILANO MALPENSA/SHARM EL SHEIKH", "in": "24/03/13 7:00", "out": "24/03/13 12:10", "aer_partenza": "MXP", "aer_arrivo": "SSH", "cod_volo": "BV 744 Y 7:00 12:10", "operatore_volo": "BV", "classe_volo": "Y" }, { "descrizione": "BV 744 Y 7:00 12:10 Pax: 2Ad.- 1Ch." }, { "descrizione": "Trattasi di volo ITC" }, { "tipo": "Voci varie", "quantita": " 1", "importo": " 6,81", "segno": "+", "descrizione": "ETS (CARBON TAX)" }, { "tipo": "Volo Ritorno", "quantita": " 3", "descrizione": "Volo SHARM EL SHEIKH/MILANO MALPENSA", "in": "31/03/13 22:10", "out": "01/04/13 2:40", "aer_partenza": "SSH", "aer_arrivo": "MXP", "cod_volo": "BV 745 Y 22:10 2:40", "operatore_volo": "BV", "classe_volo": "Y" }, { "descrizione": "BV 745 Y 22:10 2:40 Pax: 2Ad.- 1Ch." }, { "descrizione": "Trattasi di volo ITC" }, { "tipo": "Voci varie", "quantita": " 1", "importo": " 7,50", "segno": "-", "descrizione": "Sconto incondizionato Agenzia" } ] }
 		</response>
 	</bookEdenFlyRS>
+```
 
-**SOAP (esito negativo)**
-
-	<bookEdenFlyRS>
-		<response>
-			[ { "status": "KO" }, { "message": "Impossibile generare un preventivo" } ]
-		</response>
-	</bookEdenFlyRS>
-
-Questo è lo stesso esempio della funzione checkFly ma con un prezzo molto maggiore. Queto è dovuto al fatto che checkFly non considera l'adeguamento carburante, le età dei bambini ed eventuali assicurazioni. In questo caso il solo volo di a/r per i tre passeggeri è costato 300,00€ mentre gli importi che hanno fatto la differenza sono stati:
+Nel caso il prezzo totale ottenuto dalla bookEdenFly sia maggiore rispetto a quello ottenuto dalla checkFly, la motivazione sta nel fatto che checkFly non considera l'adeguamento carburante, le età dei bambini ed eventuali assicurazioni. In questo caso il solo volo di a/r per i tre passeggeri è costato 300,00€ mentre gli importi che hanno fatto la differenza sono stati:
 - **adeguamento carbunte**: 66,18€
 - **oneri adulti**: 188,34€
 - **oneri child**: 90, 38€
@@ -210,3 +198,112 @@ Questo è lo stesso esempio della funzione checkFly ma con un prezzo molto maggi
 - **assicurazione facoltativa**: 74,10€
 
 Sommando tutti questi valori alla 300,00€ del viaggio, si ha il totale di 1.001,00€.
+
+
+**Esempio negativo:** key_pacchetto errato
+
+**REST**
+```json
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{  
+         "key_pacchetto":"1234",
+         "a_dt_partenza":"2013-03-24",
+         "adulti":"2",
+         "bambini":"1",
+         "infanti":"0",
+         "passeggeri":[  
+            {  
+               "title":"Sig.",
+               "name":"prova",
+               "surname":"prova",
+               "born":"1975-01-06",
+               "phone":"+383382742333",
+               "cf":""
+            },
+            {  
+               "title":"Sig.ra",
+               "name":"prova",
+               "surname":"prova",
+               "born":"1976-08-26",
+               "phone":"",
+               "cf":""
+            },
+            {  
+               "title":"",
+               "name":"prova",
+               "surname":"prova",
+               "born":"2010-03-01",
+               "phone":"",
+               "cf":""
+            }
+         ]
+      }
+   }
+]
+
+
+{
+  "Error": "Posti disponibili non sufficienti"
+}
+```
+
+**SOAP**
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<key_pacchetto>2316</key_pacchetto>
+			<a_dt_partenza>2013-03-24</a_dt_partenza>
+			<adulti>2</adulti>
+			<bambini>1</bambini>
+			<infanti>0</infanti>
+			<passeggeri>
+				<passeggero>
+					<title>Sig.</title>
+					<name>prova</name>
+					<surname>prova</surname>
+					<born>1975-01-06</born>
+					<phone>+383382742333</phone>
+					<cf></cf>
+				</passeggero>
+				<passeggero>
+					<title>Sig.ra</title>
+					<name>prova</name>
+					<surname>prova</surname>
+					<born>1976-08-26</born>
+					<phone></phone>
+					<cf></cf>
+				</passeggero>
+				<passeggero>
+					<title></title>
+					<name>prova</name>
+					<surname>prova</surname>
+					<born>2010-03-01</born>
+					<phone></phone>
+					<cf></cf>
+				</passeggero>
+			</passeggeri>		
+		</core>
+	</1>
+
+
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<bookEdenFlyRS>
+		<response>
+			{ "Error": "Posti disponibili non sufficienti" }
+		</response>
+	</bookEdenFlyRS>
+```
