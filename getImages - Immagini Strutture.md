@@ -4,10 +4,10 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 
 **NB: le immagini presenti agli indirizzi restituite devono essere scaricate e importate sul proprio sistema.**
 
+**Esempio Request:** 
 
-**Esempio Request (ricerca per tutte le strutture):** 
-
-**REST** 
+**REST**
+**(ricerca per tutte le strutture)** 
 ```json
 [  
    {  
@@ -17,32 +17,14 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
       }
    },
    {  
-      "core":{  
+      "core":{
          "lang":"it"
       }
    }
 ]
 ```
 
-**SOAP**
-```xml
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<0>
-		<auth>
-			<username>24515</username>
-			<password>P4T26O</password>
-		</auth>
-	</0>
-	<1>
-		<core>
-			<lang>it</lang>
-		</core>
-	</1>
-```
-
-**Esempio Request (ricerca per due strutture):** 
-
-**REST** 
+**(ricerca per 2 singole strutture)**
 ```json
 [  
    {  
@@ -64,6 +46,23 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 ```
 
 **SOAP**
+**(ricerca per tutte le strutture)**
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+		</core>
+	</1>
+```
+
+**(ricerca per 2 singole strutture)**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<0>
@@ -84,12 +83,18 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 ```
 
 **Input:**:
-- **username/password:** username e password assegnati
-- **ids:** facoltativo; se NON presente, le procedura restituisce l'elenco dei link allae immagini di tutte le strutture. Se presente, restituisce risultati relativi ai soli ID indicati
+- **auth:**
+	- **username/password:** username e password assegnati
+- **core:**
+	- **ids:** facoltativo; se NON presente, la procedura restituisce un elenco di link alle descrizioni di tutte le strutture. Se presente, DEVE essere un stringa contenente gli id (separati da virgola) delle strutture di Eden Viaggi (campo id) ottenuti dalla chiamata a getHotels vista precedentemente
+	- **lang:** facoltativo; lingua in cui si vogliono prelevare le informazioni
+
+
 
 **Esempio Response:** 
 
-**REST (ricerca di tutte le immagini)** 
+**REST**
+**(ricerca di tutte le immagini)** 
 ```json
 [
   {
@@ -106,7 +111,7 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 ]
 ```
 
-**REST (ricerca di 2 singole strutture)**
+**(ricerca di 2 singole strutture)**
 ```json
 [
   {
@@ -135,7 +140,8 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 ```
 
 
-**SOAP (ricerca di tutte le descrizioni)**
+**SOAP**
+**(ricerca di tutte le descrizioni)**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getImagesRS>
@@ -145,17 +151,8 @@ Restituisce un elenco di link verso le immagini relative alle strutture di Eden 
 	</getImagesRS>
 ```
 
-
-**SOAP (ricerca per 2 singole strutture)**
+**(ricerca per 2 singole strutture)**
 ```xml
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<getImagesRS>
-		<response>
-			[ { "id": "41398", "index": "0", "link": "https://images.edenviaggi.it/eware/images/71724/65662_Hotel_Delfino_Beach_Village_Hotel_e_Residence_Marsala_Family_Club_1200_4842_.jpg" }, { "id": "41398", "index": "0", "link": "https://images.edenviaggi.it/eware/images/71724/68297_Hotel_Delfino_Beach_Village_Hotel_e_Residence_Marsala_Family_Club_4842_.jpg" }, ... ]
-		</response>
-	</getImagesRS>
-
-
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getImagesRS>
 		<response>

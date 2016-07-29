@@ -22,8 +22,10 @@
       }
    }
 ]
+```
 
 **(ricerca per 2 singole strutture)**
+```json
 [  
    {  
       "auth":{  
@@ -58,6 +60,7 @@
 			<lang>it</lang>
 		</core>
 	</1>
+```
 
 **(ricerca per 2 singole strutture)**
 ```xml
@@ -80,9 +83,11 @@
 ```
 
 **Input:**:
-- **username/password:** username e password assegnati
-- **ids:** facoltativo; se NON presente, la procedura restituisce un elenco di link alle descrizioni di tutte le strutture. Se presente, DEVE essere un stringa contenente gli id (separati da virgola) delle strutture di Eden Viaggi (campo id) ottenuti dalla chiamata a getHotels vista precedentemente
-- **lang:** facoltativo; lingua in cui si vogliono prelevare le informazioni
+- **auth:**
+	- **username/password:** username e password assegnati
+- **core:**
+	- **ids:** facoltativo; se NON presente, la procedura restituisce un elenco di link alle descrizioni di tutte le strutture. Se presente, DEVE essere un stringa contenente gli id (separati da virgola) delle strutture di Eden Viaggi (campo id) ottenuti dalla chiamata a getHotels vista precedentemente
+	- **lang:** facoltativo; lingua in cui si vogliono prelevare le informazioni
 
 
 **Esempio Response:** 
@@ -97,8 +102,10 @@
 	},
 	...
 ]
+```
 
 **(ricerca per 2 singole strutture)**
+```json
 [
   {
     "id": "72209",
@@ -123,9 +130,10 @@
 			[ { "id": "1000", "link": "http://a.b.c.d/info/fheyh.html" }, ... ]
 		</response>
 	</getInfosRS>
-
+```
 
 **(ricerca per 2 singole strutture)**
+```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<getInfosRS>
 		<response>
