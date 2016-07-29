@@ -9,8 +9,8 @@ In base ai parametri richiesti è possibile interrogare la base dati di Eden Via
 [  
    {  
       "auth":{  
-         "username":"24515",
-         "password":"P4T26O"
+         "username":"46062",
+         "password":"GZGSUO"
       }
    },
    {  
@@ -40,8 +40,8 @@ In base ai parametri richiesti è possibile interrogare la base dati di Eden Via
 ```xml
   <0>
     <auth>
-      <username>24515</username>
-      <password>P4T26O</password>
+      <username>46062</username>
+      <password>GZGSUO</password>
     </auth>
   </0>
   <1>
@@ -72,17 +72,20 @@ In base ai parametri richiesti è possibile interrogare la base dati di Eden Via
 ```
 
 **Input:**
-- **username:** username 
-- **password:** password
-- **codice_localita:** sequenza di valori interi (da 1 a n). Gli elementi **devono** essere compresi tra parentesi quadre. I valori sono separati da virgola ed identificano le località nelle quali ricercare le strutture che hanno disponibilità. Tali codici si ottengono dalla funzione *getPlaces()*
-- **lang:** lingua in cui si vogliono ottenere i risultati
-- **aeroporto:** codice IATA dell'aeroporto da cui si vuole partire
-- **data_inizio/fine:** data di inizio/fine soggiorno; formato YYYY-MM-DD (2016/07/28)
-- **rooms:** array di oggetti di tipo *room* (max 4 camere per chiamata). Ogni *room* contiene il numero di adulti (**adults**) e le età degli eventuali bambini (**childs**).
+- **auth:**
+  - **username:** username 
+  - **password:** password
+- **core:**
+  - **codice_localita:** sequenza di valori interi (da 1 a n). Gli elementi **devono** essere compresi tra parentesi quadre. I valori sono separati da virgola ed identificano le località nelle quali ricercare le strutture che hanno disponibilità. Tali codici si ottengono dalla funzione *getPlaces()*
+  - **lang:** lingua in cui si vogliono ottenere i risultati
+  - **aeroporto:** codice IATA dell'aeroporto da cui si vuole partire
+  - **data_inizio/fine:** data di inizio/fine soggiorno; formato YYYY-MM-DD (2016/07/28)
+  - **rooms:** array di oggetti di tipo *room* (max 4 camere per chiamata). Ogni *room* contiene il numero di adulti (**adults**) e le età degli eventuali bambini (**childs**).
+
 
 **Esempio Response:**
 
-**REST (esito positivo)**
+**REST**
 ```json
 {
   "0": [
