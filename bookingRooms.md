@@ -168,7 +168,7 @@ La prenotazione di un soggiorno avviene con la chiamata alla funzione "bookingRo
 
 **Esempio Request & Response esito negativo: codice_hid errato**
 
-**REST (esito positivo)**
+**REST**
 ```json
 [  
    {  
@@ -226,7 +226,7 @@ La prenotazione di un soggiorno avviene con la chiamata alla funzione "bookingRo
 }
 ```
 
-**SOAP (esito positivo)**
+**SOAP**
 ```xml
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<0>
