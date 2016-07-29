@@ -8,22 +8,36 @@
 
 **REST** 
 ```json
-{
-	"username": "00100",
-	"password": "XXXXXX",
-	"ids": "72275,80007",
-	"lang": "it"
-}
+[  
+   {  
+      "auth":{  
+         "username":"24515",
+         "password":"P4T26O"
+      }
+   },
+   {  
+      "core":{
+         "lang":"it"
+      }
+   }
+]
 ```
 
 **SOAP**
-
-	<getInfosRQ>
-		<username>00100</username>
-		<password>XXXXXX</password>
-		<ids>72275,80007</ids>
-		<lang>it</lang>
-	</getInfosRQ>
+```xml
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<0>
+		<auth>
+			<username>24515</username>
+			<password>P4T26O</password>
+		</auth>
+	</0>
+	<1>
+		<core>
+			<lang>it</lang>
+		</core>
+	</1>
+```
 
 **Input:**:
 - **username/password:** username e password assegnati
@@ -54,25 +68,23 @@
 	</getInfosRS>
 
 
-**REST (ricerca descrizione per due strutture)** 
+**REST** 
 ```json
 [
-	{
-		"id": "72275",
-		"link": "http://195.96.200.202/info/18965.html"
-	},
-	{
-		"id": "80007",
-		"link": "http://195.96.200.202/info/19190.html"
-	}
+  {
+    "id": "72209",
+    "link": "http://images.edenviaggi.it/ws/76588.html"
+  },
+  ...
 ]
 ```
 
-**SOAP (ricerca descrizione per due strutture)**
-
-	<?xml version="1.0" encoding="UTF-8" ?>
+**SOAP**
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
 	<getInfosRS>
 		<response>
-			{ "id": "72275", "link": "http://195.96.200.202/info/18965.html" }, { "id": "80007", "link": "http://195.96.200.202/info/19190.html" }
+			[ { "id": "72209", "link": "http://images.edenviaggi.it/ws/76588.html" }, ... ]
 		</response>
 	</getInfosRS>
+```
