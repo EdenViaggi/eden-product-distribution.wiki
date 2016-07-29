@@ -14,8 +14,62 @@ Permette di effettuare la conferma di un preventivo; aggiunge al preventivo anch
 
 ```
 
+**Input:**
+- **id_session:** identificativo della sessione; è il valore *idSessione* restituito dalla funzione *getQuoteSSO*; obbligatorio
+- **id_quote:** identificativo del preventivo; è il valore *numPreventivo* restituito dalla funzione *getQuoteSSO*; obbligatorio
+- **routes:** array di oggetti *route*; ogni route descrive una singola tratta associata alla pratica e per ogni tratta, vengono descritti i dettagli sui passeggeri e i biglietti:
+	- **cap:** codice IATA aeroorto di partenza
+	- **dap:** descrizione testale dell'aeroporto di partenza
+	- **caa:** codice IATA aeroporto di arrivo
+	- **daa:** descrizione testuale dell'aeroporto di arrivo
+	- **sc:** sigla della compagniia aerea
+	- **dc:** descrizione testuale della compagnia aerea
+	- **nv:** numero del volo
+	- **dp:** data di partenza; formato YYYY-MM-DD
+	- **ds:** data scadenza del biglietto; formato YYYY-MM-DD
+	- **op:** orario di partenza; formato HH,MM
+	- **oa:** orario arrivo; formato HH,MM
+	- **ar:** indica se abbiamo solo andata o andata e ritorno (a oppure a/r)
+	- **cv:** classe del volo
+	- **icb:** importo costo base; indica il costo puro della tratta pagato da Eden al fornitore
+	- **vc:** indica la valura dell'importo costo base
+	- **ica:** importo costi accessori; importi accessori pagati da Eden al fornitore
+	- **pva:** indica il numero di posti venduti ad adulti
+	- **pvc:** indica il numero di posti venduti a bambini
+	- **pvi:** indica il numero di posti venduti a neonati
+	- **ita:** importo unitario per biglietto adulto
+	- **itc:** importo unitario per biglietto children
+	- **iti:** importo unitario per biglietto neonati
+	- **tickets:** array di oggetti *ticket*; contengono informazioni sui passeggeri ed i biglietti associati alla tratta in oggetto:
+		- **title:** titolo del passeggeto
+		- **name:** nome del passeggero
+		- **surname:** cognome del passeggero
+		- **nb:** numero del biglietto
+		- **pnr:** id del PNR
 
-**Esempio Request (esito negativo):**
+
+**Esempio Response:**
+
+**REST**
+```json
+
+```
+
+**SOAP**
+```xml
+
+```
+
+**Output:**
+- **status:** esito dell'operazione
+- **cod_pratica:** identificativo della pratica
+- **prezzo:** importo totale
+- **prezzoPsPlus:** importo dell'assicurazione facoltativa PSP
+- **commissioni:** importo commissioni
+- **netto**
+
+
+**Esempio esito negativo:**
 
 **REST**
 ```json
